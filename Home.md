@@ -21,13 +21,15 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
    - Crowdsourcing im Vorfeld
 - Was fällt weg?
    - Virtuelle 2D Umgebung (Remo), evtl. ein Teams Immersive Meeting nutzen? (im Orga-Team mal testen) -> Nicole: wenn als Programmpunkt (ein Breakout Raum dafür, 3 für SOS)
+- Satelliten
 - Teamzuordnung (2-3 Leute pro Team, 1-2 Teams pro Person)
-   - Content Team
-   - Arts & Beauty Team (inkl. Design, CI)
+   - Content Team (Simon, Marcel, Sandra)
+   - Arts & Beauty Team (inkl. Design, CI, Logo, Key Visual) (Sandra, Simon)
    - Makeathon Team (Marina, Heidi, Ellen)
-   - Satelliten & Community Team (inkl. Promo & Kommunikation oder extra?)
-   - Party Team (Abendveranstaltung)
-   - Technik Team Bühne
-   - Perfectly Hybrid Team (inkl. hybride Sessionräume, Roombuddys) (Thomas, Marina, Hans)
+   - Satelliten & Community Team (inkl. Promo & Kommunikation oder extra?) (Ellen, Nicole, Achim, Susan)
+   - Party Team? (Abendveranstaltung) -> [Reverse Turing Test](https://media.ccc.de/v/1c2-6610-reverse_turing_test), keine Extra
+   - Technik Team Bühne (Benedikt, Magnus?, Flo?, Marcel)
+   - Perfectly Hybrid Team (inkl. hybride Sessionräume, Roombuddys, AI-Doku) (Thomas, Hans, Nicole, Simon (für Doku), Ellen)
+   - Moderation Team (Marina, Harald)
 
 ## 11.07. (Retro)
