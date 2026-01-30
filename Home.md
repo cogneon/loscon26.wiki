@@ -31,5 +31,6 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
    - Technik Team Bühne (Benedikt, Magnus?, Flo?, Marcel)
    - Perfectly Hybrid Team (inkl. hybride Sessionräume, Roombuddys, AI-Doku) (Thomas, Hans, Nicole, Simon (für Doku), Ellen)
    - Moderation Team (Marina, Harald)
+   - Welcome Team (Heidi, Andja)
 
 ## 11.07. (Retro)
