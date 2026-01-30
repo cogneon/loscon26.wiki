@@ -20,7 +20,7 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
    - Selforganized Session (Sessionräume in den Abend hinein buchbar)
    - Crowdsourcing im Vorfeld
 - Was fällt weg?
-   - Virtuelle 2D Umgebung (Remo), evtl. ein Teams Immersive Meeting nutzen? (im Orga-Team mal testen)
+   - Virtuelle 2D Umgebung (Remo), evtl. ein Teams Immersive Meeting nutzen? (im Orga-Team mal testen) -> Nicole: wenn als Programmpunkt (ein Breakout Raum dafür, 3 für SOS)
 - Teamzuordnung (2-3 Leute pro Team, 1-2 Teams pro Person)
    - Content Team
    - Arts & Beauty Team (inkl. Design, CI)
