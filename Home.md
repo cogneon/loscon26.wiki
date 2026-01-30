@@ -24,7 +24,7 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 - Teamzuordnung (2-3 Leute pro Team, 1-2 Teams pro Person)
    - Content Team
    - Arts & Beauty Team (inkl. Design, CI)
-   - Makethon Team
+   - Makethon Team (Marina, Heidi, Ellen)
    - Satelliten & Community Team (inkl. Pormo & Kommunikation oder extra?)
    - Party Team (Abendveranstaltung)
    - Technik Team Bühne
