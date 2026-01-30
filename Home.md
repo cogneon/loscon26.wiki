@@ -28,6 +28,6 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
    - Satelliten & Community Team (inkl. Pormo & Kommunikation oder extra?)
    - Party Team (Abendveranstaltung)
    - Technik Team Bühne
-   - Perfectly Hybrid Team (inkl. hybride Sessionräume, Roombuddys) (Thomas, Marina)
+   - Perfectly Hybrid Team (inkl. hybride Sessionräume, Roombuddys) (Thomas, Marina, Hans)
 
 ## 11.07. (Retro)
