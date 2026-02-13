@@ -3,7 +3,7 @@
 - Ticketshop: 
 - Programm/CfP: 
 - E-Mail: loscon@cogneon.io (noch nicht eingerichtet)
-- loscon24 Lessons Learned und Empfehlungen: https://pad.cogneon.io/p/r.2b3b1e8aa3b1fb95627853a355ecb5cc
+- Lessons Learned von [loscon24](https://pad.cogneon.io/p/r.2b3b1e8aa3b1fb95627853a355ecb5cc) und [loscon25](https://github.com/cogneon/loscon25/wiki/Lessons-Learned)
 
 # Orga-Calls 
 Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams statt:
