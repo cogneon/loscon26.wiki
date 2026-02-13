@@ -21,13 +21,14 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 - 18.06., 13-14h: Vorab-Webkonferenz
 - Offen: Self Organized Session ausserhalb des offiziellen Programms anbieten (Tag 1 Vormittag und Abend)
 
-### Arts & Beauty Team (Sandra, Simon):
+### Web & Design Team (inkl. Arts & Beauty) (Sandra, Simon):
 
 - Frage: ist hier Promo über Social Media mit dabei oder machen wir das extra?
 - Badge erstellen
 - Key Visual erstellen (Postkartenformat)
 - Banner erstellen (Landing Page oben, Linkedin Event)
 - Pin für Lanyard erstellen (wieder rund!)
+- Infoseiten überarbeiten
 - Merch-Shop launchen
 - Offen: Umsetzung Design/Deko in der Burg
 
