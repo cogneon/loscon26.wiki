@@ -1,5 +1,5 @@
 # Quicklinks
-- Website: https://loscon.lernos.org (noch die loscon24)
+- Website: https://loscon.lernos.org (noch die loscon25)
 - Ticketshop: 
 - Programm/CfP: 
 - E-Mail: loscon@cogneon.io (noch nicht eingerichtet)
