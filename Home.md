@@ -27,6 +27,8 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 - Badge erstellen
 - Key Visual erstellen (Postkartenformat)
 - Banner erstellen (Landing Page oben, Linkedin Event)
+- Pin für Lanyard erstellen (wieder rund!)
+- Merch-Shop launchen
 - Offen: Umsetzung Design/Deko in der Burg
 
 ### Makeathon Team (Marina, Heidi, Ellen):
