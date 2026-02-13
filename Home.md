@@ -11,35 +11,71 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 ## 13.02.
 
 - Lessons Learned von DATEV DigiCamp (Antennenverstärker EINSCHALTEN ;-)
+- Landing Page und Ticketshop geht in v1 heute oder am WoE online, Frühbucherrabatt dann wieder bis Ende März
+- Planung wichtiger Meilensteine und Termine, übernehmen wir danach wieder in die Issues auf Github (Grobe Meilenstein und Kernthemen der Teams, um autonome Arbeit zu ermöglichen (sollen wir in Kürze mal einen längeren Termin machen, um möglichst viele "Pflöcke" einzurammen?)
 
-### Teamplanung
+### Content Team (Simon, Marcel, Sandra):
 
-Grobe Meilenstein und Kernthemen der Teams, um autonome Arbeit zu ermöglichen (sollen wir in Kürze mal einen längeren Termin machen, um möglichst viele "Pflöcke" einzurammen?)
+- Mitte März-Mitte Mai: Call for Participation (Hälfte der Talks/Sessions, Lightning Talks -> Auswahl nach "werbefrei" und "gut zum Kernthema passend")
+- Mitte Mai: Programm v1 fertig (pretalx)
+- 18.06., 13-14h: Vorab-Webkonferenz
+- Offen: Self Organized Session ausserhalb des offiziellen Programms anbieten (Tag 1 Vormittag und Abend)
 
-**Content Team (Simon, Marcel, Sandra):**
+### Arts & Beauty Team (Sandra, Simon):
 
-**Arts & Beauty Team (Sandra, Simon):**
+- Frage: ist hier Promo über Social Media mit dabei oder machen wir das extra?
+- Badge erstellen
+- Key Visual erstellen (Postkartenformat)
+- Banner erstellen (Landing Page oben, Linkedin Event)
+- Offen: Umsetzung Design/Deko in der Burg
 
-(inkl. Design, CI, Logo, Key Visual)
+### Makeathon Team (Marina, Heidi, Ellen):
 
-**Makeathon Team (Marina, Heidi, Ellen):**
-
-**Satelliten & Community Team (Ellen, Nicole, Achim, Susan):**
+### Satelliten & Community Team (Ellen, Nicole, Achim, Susan):**
 (inkl. Promo & Kommunikation oder extra?)
 
-**Party Team?:**
+- Landing Page zu Satelliten überarbeiten (welche Satelliten gibt es? wie kann man einen Satelliten anbieten?)
+- Kontakt zu potentiellen Satelliten aufnehmen und Satelliten einwerben (was stecken wir uns als Ziel?)
+
+### Technik Team Bühne (Benedikt, Magnus?, Flo?, Marcel)
+
+- Entscheidung Toolset: Teams, Zoom L8, Atem Mini Pro, 2x Canon X Kameras
+- Offen: Recording auf Kamera in Full HD statt Teams Recording ausspielen
+- Offen: "Reporter-Tisch" an dem sich 1-2 Leute mit Online-Leuten unterhalten können, ohne dass das im Raum hörbar ist (wie bei Fußball-Übertragung, Biathlon, Schlag den Raab, Wetten Dass)
+
+### Perfectly Hybrid Team (Thomas, Hans, Nicole, Simon (für Doku), Ellen)
+
+Offen: wollen wir ein Teams Immersive Meeting als Möglichkeit für informellen Austausch mal testen?
+
+**Hybride Breakout-Räume:**
+
+- Toolset: Beamer von der Burg, Hybrid Meeting Kits von uns (Ubuntu-PCs, Helium-Browser für Teams, Würfelmikros, Raumkamera)
+- Room Buddy Doku erstellen (Aufgabenbeschreibung, Sushi-Card-Prinzip damit wir die auch im Raum auslegen können)
+- Room Buddy "Schichten" definieren und Room Buddys finden
+- Onboarding Roombuddys durchführen
+
+**KI-basierte Dokumentation:**
+
+- Ziele
+   - Größtmögliche Automatisierung (Skripte mit Cronjob auf Mac Mini)
+   - Parallele Generierung mit Frontline-Modell (Claude) und Open-Weights-Modell (GPT OSS 120B oder 20B, entweder lokal oder Inferenz in Deutschland z.B. [bei IONOS](https://cloud.ionos.de/managed/ai-model-hub))
+   - Neues Zielformat "mediawiki" für Übertrag in COPEDIA (wie [wtc25](https://wiki.cogneon.de/wtc25))
+- Konzept erstellen und testen (z.B. mit KnowTouch Inhalten 2016 und 2018)
+- Offen: Übergreifende Auswertung für die Abschlussrunde (Beispiel Digicamp: 3 "Key Takeaways", auf das das Publikum reagieren konnte).
+
+### Party Team
+
+Kommt später.
 
 (Abendveranstaltung) -> [Reverse Turing Test](https://media.ccc.de/v/1c2-6610-reverse_turing_test), keine Extra
 
-**Technik Team Bühne (Benedikt, Magnus?, Flo?, Marcel):**
+### Moderation Team (Marina, Harald)
 
-**Perfectly Hybrid Team (Thomas, Hans, Nicole, Simon (für Doku), Ellen):**
+Kommt später.
 
-(inkl. hybride Sessionräume, Roombuddys, AI-Doku)
+### Welcome Team (Heidi, Andja)
 
-**Moderation Team (Marina, Harald):**
-
-**Welcome Team (Heidi, Andja):**
+Kommt später.
 
 ## 21.02.
 - Kurzer Rückblick auf Briefing Nürnberg Digital Festival und Motto [Recode the Future](https://nuernberg.digital/de/blog/2026/recode_the_future)
