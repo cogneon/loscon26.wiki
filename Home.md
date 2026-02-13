@@ -51,7 +51,7 @@ Offen: wollen wir ein Teams Immersive Meeting als Möglichkeit für informellen 
 
 - Bisher Discord geplant, Diskussion zu Altersverifikation beobachten (für die Zukunft: Alternativen screenen, z.B. Matrix)
 - Discord Server konfigurieren
-- Idee: "Tinder-Ansatz" für die virtuelle Vorstellungsrunde, Vorstellung in Discord-Kanal, KI-basiertes Matching)
+- Idee: "Tinder-Ansatz" für die virtuelle Vorstellungsrunde, Vorstellung in Discord-Kanal, KI-basiertes Matching (Alternativ: bei DATEV haben wir aus Vorstellungsrunde eine Themen-Mindmap gemacht)
 
 **Hybride Breakout-Räume:**
 
@@ -59,6 +59,7 @@ Offen: wollen wir ein Teams Immersive Meeting als Möglichkeit für informellen 
 - Room Buddy Doku erstellen (Aufgabenbeschreibung, Sushi-Card-Prinzip damit wir die auch im Raum auslegen können)
 - Room Buddy "Schichten" definieren und Room Buddys finden
 - Onboarding Roombuddys durchführen
+- Idee: Pads pro Raum für Doku, könnte leichter als Whiteboards in KI-Doku einfließen (Whiteboard ganz weglassen?)
 
 **KI-basierte Dokumentation:**
 
