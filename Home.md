@@ -47,6 +47,10 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 
 Offen: wollen wir ein Teams Immersive Meeting als Möglichkeit für informellen Austausch mal testen?
 
+**Community-Chat-Plattform:**
+
+- Bisher Discord geplant, Diskussion zu Altersverifikation beobachten (für die Zukunft: Alternativen screenen, z.B. Matrix)
+
 **Hybride Breakout-Räume:**
 
 - Toolset: Beamer von der Burg, Hybrid Meeting Kits von uns (Ubuntu-PCs, Helium-Browser für Teams, Würfelmikros, Raumkamera)
