@@ -50,6 +50,8 @@ Offen: wollen wir ein Teams Immersive Meeting als Möglichkeit für informellen 
 **Community-Chat-Plattform:**
 
 - Bisher Discord geplant, Diskussion zu Altersverifikation beobachten (für die Zukunft: Alternativen screenen, z.B. Matrix)
+- Discord Server konfigurieren
+- Idee: "Tinder-Ansatz" für die virtuelle Vorstellungsrunde, Vorstellung in Discord-Kanal, KI-basiertes Matching)
 
 **Hybride Breakout-Räume:**
 
