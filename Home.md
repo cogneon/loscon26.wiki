@@ -16,39 +16,52 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 
 ### Content Team (Simon, Marcel, Sandra):
 
-- Mitte März-Mitte Mai: Call for Participation (Hälfte der Talks/Sessions, Lightning Talks -> Auswahl nach "werbefrei" und "gut zum Kernthema passend")
-- Mitte Mai: Programm v1 fertig (pretalx)
+- Mitte März-Ende April: Call for Participation (Hälfte der Talks/Sessions, Lightning Talks -> Auswahl nach "werbefrei" und "gut zum Kernthema passend")
+- Anfang Mai: Programm v1 fertig (pretalx)
 - 18.06., 13-14h: Vorab-Webkonferenz
-- Offen: Self Organized Session ausserhalb des offiziellen Programms anbieten (Tag 1 Vormittag und Abend)
+- Offen: Self Organized Session ausserhalb des offiziellen Programms anbieten (Tag 1 Vormittag und/oder Abend)
+   - Ellen: Vormittag verwässert den Start, Abends geil
+   - Nicole: Abends gut, Vormittag läuft Teams noch nicht
 
 ### Web & Design Team (inkl. Arts & Beauty) (Sandra, Simon):
 
 - Frage: ist hier Promo über Social Media mit dabei oder machen wir das extra?
-- Badge erstellen
-- Key Visual erstellen (Postkartenformat)
+- Badge erstellen (Badgr abkündigt)
+- Key Visual erstellen (Postkartenformat) -> wer welche braucht melden (auch Satelliten)
 - Banner erstellen (Landing Page oben, Linkedin Event)
 - Pin für Lanyard erstellen (wieder rund!)
 - Infoseiten überarbeiten
 - Merch-Shop launchen
-- Offen: Umsetzung Design/Deko in der Burg
+- Offen: Umsetzung Design/Deko in der Burg - Ideen sind gefragt :)
 
 ### Makeathon Team (Marina, Heidi, Ellen):
+
+- Kata schreibe
+- Prototype testen (Team + Thomas, Nicole, Roland, Susann, Christian?)
 
 ### Satelliten & Community Team (Ellen, Nicole, Achim, Susan):**
 (inkl. Promo & Kommunikation oder extra?)
 
-- Landing Page zu Satelliten überarbeiten (welche Satelliten gibt es? wie kann man einen Satelliten anbieten?)
-- Kontakt zu potentiellen Satelliten aufnehmen und Satelliten einwerben (was stecken wir uns als Ziel?)
+- Bestehende Satelliten:
+   - Würzburg (Ellen), https://www.nomad-reconnect.de
+   - Hamburg 2x vhs (Karl), ofs (Harald)
+   - München (LV1871)
+   - Berlin (TÜV Verband)
+   - Mallorca (Doris?)
+- Landing Page zu Satelliten überarbeiten (Trennen: welche Satelliten gibt es? wie kann man einen Satelliten anbieten?)
+   - Betreiber brauchen mehr Infos, die die Tln. nicht interessieren
+   - Hauptseite zu Satellit, dann ggf. Unterseiten (LL checken)
+- Kontakt zu potentiellen Satelliten aufnehmen und Satelliten einwerben (was stecken wir uns als Ziel? 10 Satelliten 2026)
 
 ### Technik Team Bühne (Benedikt, Magnus?, Flo?, Marcel)
 
 - Entscheidung Toolset: Teams, Zoom L8, Atem Mini Pro, 2x Canon X Kameras
 - Offen: Recording auf Kamera in Full HD statt Teams Recording ausspielen
-- Offen: "Reporter-Tisch" an dem sich 1-2 Leute mit Online-Leuten unterhalten können, ohne dass das im Raum hörbar ist (wie bei Fußball-Übertragung, Biathlon, Schlag den Raab, Wetten Dass)
+- Offen: "Reporter-Tisch" an dem sich 1-2 Leute mit Online-Leuten unterhalten können, ohne dass das im Raum hörbar ist (wie bei Fußball-Übertragung, Biathlon, Schlag den Raab, Wetten Dass) - (Roland, Heidi?)
 
 ### Perfectly Hybrid Team (Thomas, Hans, Nicole, Simon (für Doku), Ellen)
 
-Offen: wollen wir ein Teams Immersive Meeting als Möglichkeit für informellen Austausch mal testen?
+Offen: wollen wir ein Teams Immersive Meeting als Möglichkeit für informellen Austausch mal testen? (clc90 und clchh machen gemeinsames Event im April, wahrscheinlich nicht Teams?)
 
 **Community-Chat-Plattform:**
 
@@ -64,6 +77,7 @@ Offen: wollen wir ein Teams Immersive Meeting als Möglichkeit für informellen 
 - Room Buddy "Schichten" definieren und Room Buddys finden
 - Onboarding Roombuddys durchführen
 - Idee: Pads pro Raum für Doku, könnte leichter als Whiteboards in KI-Doku einfließen (Whiteboard ganz weglassen?)
+   - Nicole: Grundsätzlich gut, Onliner haben wenig mitgeschrieben (schwächt das den Discord Kanal?) to be discussed
 
 **KI-basierte Dokumentation:**
 
@@ -73,6 +87,7 @@ Offen: wollen wir ein Teams Immersive Meeting als Möglichkeit für informellen 
    - Neues Zielformat "mediawiki" für Übertrag in COPEDIA (wie [wtc25](https://wiki.cogneon.de/wtc25))
 - Konzept erstellen und testen (z.B. mit KnowTouch Inhalten 2016 und 2018)
 - Offen: Übergreifende Auswertung für die Abschlussrunde (Beispiel Digicamp: 3 "Key Takeaways", auf das das Publikum reagieren konnte).
+- Offen: Welche Rolle spielt pretalx nach dem Event? Prozess Nachbereitung definieren
 
 ### Party Team
 
