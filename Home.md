@@ -53,6 +53,7 @@ Offen: wollen wir ein Teams Immersive Meeting als Möglichkeit für informellen 
 
 - Bisher Discord geplant, Diskussion zu Altersverifikation beobachten (für die Zukunft: Alternativen screenen, z.B. Matrix)
 - Discord Server konfigurieren
+- Mastodon-Push, passend zur Aktion #DigitalIndependenceDay
 - Idee: "Tinder-Ansatz" für die virtuelle Vorstellungsrunde, Vorstellung in Discord-Kanal, KI-basiertes Matching (Alternativ: bei DATEV haben wir aus Vorstellungsrunde eine Themen-Mindmap gemacht)
 
 **Hybride Breakout-Räume:**
