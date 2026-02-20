@@ -15,6 +15,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 ## 20.02.
 
 - Discord bleibt für 2026 das Tool der Wahl, für 2027 halten wir aber die Augen offen
+- Launch Infopages 02.03., Frühbucherpreis bis 30.03.
 - Das im KI Podcast vorgestellte Spiel [Promptables](https://steamcommunity.com/app/4258720/guides/) wird voraussichtlich im April rauskommen. Das wäre IMHO was für die Abendveranstaltung oder einen der SOS-Räume. -> Diskussion
 - Umgang mit Github in der Orga
    - Alle (außer Roland) müssten Zugriff aufs Repo haben?
