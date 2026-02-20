@@ -5,3 +5,4 @@ Wir treffen uns optional um 11:30h in der Akademie zum Mittagessen und fahren da
 | Name | Wo? | Tag 0 | Tag 1 | Tag 2 | Abbau | Bemerkung |
 | --- | --- | --- | --- | --- | --- | --- |
 | Simon | vor Ort | ✅ | ✅ | ✅ | ✅ | Tag 0 ab 09:00 in der Akademie |
+| Thomas S.| vor Ort | ✅ | ✅ | ✅ | --- | Tag 0 ab 11:00 in der Akademie |
