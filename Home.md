@@ -120,7 +120,7 @@ Kommt später.
 
 Kommt später.
 
-## 21.02.
+## 30.01.
 - Kurzer Rückblick auf Briefing Nürnberg Digital Festival und Motto [Recode the Future](https://nuernberg.digital/de/blog/2026/recode_the_future)
 - Info zu [AI Crowdsourcing 2026](https://cogneon.de/2026/01/29/ai-crowdsourcing-2026-gemeinsam-die-wirklich-nuetzlichen-ki-anwendungen-finden-2/)
 - Motto/Design: "AI for Work that Works!", Matrix-Design
