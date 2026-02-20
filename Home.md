@@ -7,6 +7,21 @@
 
 # Orga-Calls 
 Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams statt:
+## 11.07. (Retro)
+
+Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite loscon26 Lessons Learned eintragen.
+
+## 20.02.
+
+- Discord bleibt für 2026 das Tool der Wahl, für 2027 halten wir aber die Augen offen
+- Das im KI Podcast vorgestellte Spiel [Promptables](https://steamcommunity.com/app/4258720/guides/) wird voraussichtlich im April rauskommen. Das wäre IMHO was für die Abendveranstaltung oder einen der SOS-Räume. -> Diskussion
+- Umgang mit Github in der Orga
+   - Alle (außer Roland) müssten Zugriff aufs Repo haben?
+   - Code: hier "leben" und src (Source) die Quellen für die loscon Website https://cogneon.github.io/loscon26 (leitet noch auf alte Site weiter)
+   - Issues: hier verwalten alle Teams Ihre Aufgaben, Vorschlag: wir arbeiten mit Namenszuordnung auf den Tickets und Labeln (todo, doing (bis zum nächsten Treffen) und done)? Links zu Issues können bei Fragen in Discord gepostet werden.
+   - Wiki: hier können wir beliebig Seiten anlegen, Vorschlag: verwenden wir für Konzeptionen und finale Doku, die nicht auf die Infoseiten kommen sollen (z.B. Ablauf Makathon)
+   - Tipp: mit der Github App bekommt man Issues/Diskussion mit
+   - Tipp: mit Github Desktop kann man sich das Repo lokal auf den Rechner synchronisieren, daran Arbeiten und dann wieder zurücksonchronisieren (committen, dabei gibt man in einer commit message an, was man geändert hat)
 
 ## 13.02.
 
@@ -127,5 +142,3 @@ Kommt später.
    - Perfectly Hybrid Team (inkl. hybride Sessionräume, Roombuddys, AI-Doku) (Thomas, Hans, Nicole, Simon (für Doku), Ellen)
    - Moderation Team (Marina, Harald)
    - Welcome Team (Heidi, Andja)
-
-## 11.07. (Retro)
