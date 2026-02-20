@@ -1,0 +1,3 @@
+Hier kann das Orga-Team schon während der Orga-Phase Erfahrungen und Einsichten aufschreiben, damit wir die in der Retro nicht vergessen.
+
+- ...
