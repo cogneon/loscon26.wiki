@@ -61,7 +61,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 
 - Bestehende Satelliten:
    - Würzburg (Ellen), https://www.nomad-reconnect.de
-   - Hamburg 2x vhs (Karl), ofs (Harald)
+   - Hamburg 2x vhs (Karl), osb-international (Harald)
    - München (LV1871)
    - Berlin (TÜV Verband)
    - Mallorca (Doris?)
