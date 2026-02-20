@@ -7,9 +7,10 @@
 
 # Orga-Calls 
 Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams statt:
+
 ## 11.07. (Retro)
 
-Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite loscon26 Lessons Learned eintragen.
+Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
 ## 20.02.
 
@@ -19,7 +20,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
    - Alle (außer Roland) müssten Zugriff aufs Repo haben?
    - Code: hier "leben" und src (Source) die Quellen für die loscon Website https://cogneon.github.io/loscon26 (leitet noch auf alte Site weiter)
    - Issues: hier verwalten alle Teams Ihre Aufgaben, Vorschlag: wir arbeiten mit Namenszuordnung auf den Tickets und Labeln (todo, doing (bis zum nächsten Treffen) und done)? Links zu Issues können bei Fragen in Discord gepostet werden.
-   - Wiki: hier können wir beliebig Seiten anlegen, Vorschlag: verwenden wir für Konzeptionen und finale Doku, die nicht auf die Infoseiten kommen sollen (z.B. Ablauf Makathon)
+   - Wiki: hier können wir beliebig Seiten anlegen, Vorschlag: verwenden wir für Konzeptionen und finale Doku, die nicht auf die Infoseiten kommen sollen (z.B. Ablauf Makathon); das Wiki kann kein WYSIWYG, sondern [Markdown](https://de.wikipedia.org/wiki/Markdown) (ich schaue mir mal an, ob [Cristal](https://cristal.xwiki.org/xwiki/bin/view/Main/) eine Option für uns ist)
    - Tipp: mit der Github App bekommt man Issues/Diskussion mit
    - Tipp: mit Github Desktop kann man sich das Repo lokal auf den Rechner synchronisieren, daran Arbeiten und dann wieder zurücksonchronisieren (committen, dabei gibt man in einer commit message an, was man geändert hat)
 
