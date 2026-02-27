@@ -1,8 +1,8 @@
 # Quicklinks
 - Website: https://loscon.lernos.org (noch die loscon25)
-- Ticketshop: 
+- Ticketshop: https://pretix.eu/cogneon/loscon26/
 - Programm/CfP: 
-- E-Mail: loscon@cogneon.io (noch nicht eingerichtet)
+- E-Mail: loscon@cogneon.io
 - Lessons Learned von [loscon24](https://pad.cogneon.io/p/r.2b3b1e8aa3b1fb95627853a355ecb5cc) und [loscon25](https://github.com/cogneon/loscon25/wiki/Lessons-Learned)
 
 # Orga-Calls 
@@ -15,8 +15,16 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 ## 27.02.
 
 - Terminplanung Meilensteine bis zur loscon26
+   - 01.03.: Start Ticketverkauf, Versand Einladung an loscon Alumni und Leitfaden-Teams
+   - 16.03.: Start Call for Participation (CfP) für Lightning Talks (Tag 1), Talks & Workshops (Tag 2, 8 Stück)
+   - 31.03.: Ende Frühbucherpreis
+   - 30.04.: Ende CfP
+   - 11.05.: Programm Version 1.0 (2 Impulse, 10 Lightning Talks, 8 Talks/Workshops)
+   - 18.06.: Vorab-Webkonferenz (13-14h)
+   - 23./24.06.: loscon26
 - Fahrplan für Tag 1 und 2 für pretalx
-- Kommunikation von jetzt bis Ende März
+- Testphase Makeathon im April?
+- Kommunikation von jetzt bis Ende März (extra Termin?)
 
 ## 20.02.
 
