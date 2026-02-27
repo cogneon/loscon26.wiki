@@ -29,6 +29,8 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Anwesenheiten im [Einsatzplan](https://github.com/cogneon/loscon26/wiki/Einsatzplan)
 - Kommunikation von jetzt bis Ende März (extra Termin?)
 
+Termin mit Info für Session-Owner und Podcastende (in der Woche vor der loscon).
+
 ## 20.02.
 
 - Discord bleibt für 2026 das Tool der Wahl, für 2027 halten wir aber die Augen offen
