@@ -18,7 +18,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Terminplanung Meilensteine bis zur loscon26
    - 01.03.: Start Ticketverkauf, Versand Einladung an loscon Alumni und Leitfaden-Teams
    - 16.03.: Start Call for Participation (CfP) für Lightning Talks (Tag 1), Talks & Workshops (Tag 2, 8 Stück), Podcasts (4)
-   - 16.03.: Start Ansprache potentielle Satelliten
+   - 16.03.: Start Ansprache potentielle Satelliten (Call for Satellites)
    - 31.03.: Ende Frühbucherpreis
    - 30.04.: Ende CfP
    - 11.05.: Programm Version 1.0 (2 Impulse, 10 Lightning Talks, 8 Talks/Workshops)
