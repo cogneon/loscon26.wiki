@@ -5,19 +5,19 @@ Wir treffen uns optional um 11:30h in der Akademie zum Mittagessen und fahren da
 | Name | Wo? | Tag 0 | Tag 1 | Tag 2 | Abbau | Abendessen | Bemerkung |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Anke | | | | | | | |
-| Benedikt | | | | | | | |
+| Benedikt | vor Ort | | | | | | |
 | Brigitte | | | | | | | |
-| Christian | | | | | | | |
-| Doris | | | | | | | |
+| Christian | vor Ort | | ✅ | ✅| | | | |
+| Doris | Online | | | | | | |
 | Ellen | | | | | | | |
 | Felix |vor Ort | ✅| ✅|✅ |❌ |❌ |Tag 0 ab 13-14 h in der Burg |
-| Hans | | | | | | | |
-| Harald | | | | | | | |
+| Hans | vor Ort | | | | | | |
+| Harald | vor Ort | | | | | | |
 | Heidi | vor Ort | ✅ | ✅ | ✅ | ✅ | ✅ | Tag 0 ab 11:00 in der Akademie |
 | Marcel | vor Ort | | | | | | |
-| Marina | | | | | | | |
-| Nicole | | | | | | | |
-| Roland | | | | | | | |
+| Marina | vor Ort | | | | | | |
+| Nicole | Online | | | | | | |
+| Roland | vor Ort | | | | | | |
 | Sabrina | | | | | | | |
 | Simon | vor Ort | ✅ | ✅ | ✅ | ✅ | ✅ | Tag 0 ab 09:00 in der Akademie |
 | Susann | | | | | | | |
