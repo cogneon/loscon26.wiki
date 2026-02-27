@@ -1,7 +1,7 @@
 # Quicklinks
 - Website: https://loscon.lernos.org (noch die loscon25)
 - Ticketshop: https://pretix.eu/cogneon/loscon26/
-- Programm/CfP: 
+- Programm/CfP: https://pretalx.com/loscon26/cfp
 - E-Mail: loscon@cogneon.io
 - Lessons Learned von [loscon24](https://pad.cogneon.io/p/r.2b3b1e8aa3b1fb95627853a355ecb5cc) und [loscon25](https://github.com/cogneon/loscon25/wiki/Lessons-Learned)
 
