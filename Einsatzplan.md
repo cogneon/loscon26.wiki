@@ -10,7 +10,7 @@ Wir treffen uns optional um 11:30h in der Akademie zum Mittagessen und fahren da
 | Christian | | | | | | | |
 | Doris | | | | | | | |
 | Ellen | | | | | | | |
-| Felix | | | | | | | |
+| Felix |vor Ort | ✅| ✅|✅ |❌ |❌ |Tag 0 ab 13-14 h in der Burg |
 | Hans | | | | | | | |
 | Harald | | | | | | | |
 | Heidi | | | | | | | |
