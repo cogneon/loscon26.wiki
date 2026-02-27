@@ -14,7 +14,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 
 ## 27.02.
 
-- Gutscheincode für die Anmeldung angekommen
+- Gutscheincode für die Anmeldung angekommen?
 - Terminplanung Meilensteine bis zur loscon26
    - 01.03.: Start Ticketverkauf, Versand Einladung an loscon Alumni und Leitfaden-Teams
    - 16.03.: Start Call for Participation (CfP) für Lightning Talks (Tag 1), Talks & Workshops (Tag 2, 8 Stück), Podcasts (4)
