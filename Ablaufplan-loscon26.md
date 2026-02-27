@@ -27,7 +27,7 @@ Aufbau
 | Start | Ende | Programmpunkt | Verantwortlich | Technik & Ressourcen | Anmerkungen |
 | --- | --- | --- | --- | --- | --- |
 | 08:00 | | Orga-Team trifft sich an der Burg | | | |
-| 09:00 | | Anmoderation und Sessionplanung | | Marina, Harald | 8 Sessions |
+| 09:00 | | Anmoderation und Sessionplanung | | Marina, Harald | 8 Sessions, in Pretalx vorausgefüllt |
 | 09:45 | | Pause | | | |
 | 10:00 | 10:45 | Sessionrunde 1 | | | |
 | 11:00 | 11:45 | Sessionrunde 2 | | | |
