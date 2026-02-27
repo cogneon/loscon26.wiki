@@ -14,9 +14,11 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 
 ## 27.02.
 
+- Gutscheincode für die Anmeldung angekommen
 - Terminplanung Meilensteine bis zur loscon26
    - 01.03.: Start Ticketverkauf, Versand Einladung an loscon Alumni und Leitfaden-Teams
    - 16.03.: Start Call for Participation (CfP) für Lightning Talks (Tag 1), Talks & Workshops (Tag 2, 8 Stück)
+   - 16.03.: Start Ansprache potentielle Satelliten
    - 31.03.: Ende Frühbucherpreis
    - 30.04.: Ende CfP
    - 11.05.: Programm Version 1.0 (2 Impulse, 10 Lightning Talks, 8 Talks/Workshops)
@@ -24,6 +26,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
    - 23./24.06.: loscon26
 - Fahrplan für Tag 1 und 2 für pretalx
 - Testphase Makeathon im April?
+- Anwesenheiten im [Einsatzplan](https://github.com/cogneon/loscon26/wiki/Einsatzplan)
 - Kommunikation von jetzt bis Ende März (extra Termin?)
 
 ## 20.02.
