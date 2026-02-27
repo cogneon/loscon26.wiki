@@ -29,7 +29,7 @@ Aufbau
 | 08:00 | | Orga-Team trifft sich an der Burg | | | |
 | 09:00 | | Anmoderation und Sessionplanung | | Marina, Harald | 8 Sessions, in Pretalx vorausgefüllt, wir brauchen Formular, weil kein Conceptboard mehr |
 | 09:45 | | Pause | | | |
-| 10:00 | 10:45 | Sessionrunde 1 | | | |
+| 10:00 | 10:45 | Sessionrunde 1 | | | Etherpad vs. Nextcloud MD-File für Doku -> testen |
 | 11:00 | 11:45 | Sessionrunde 2 | | | |
 | 11:45 | | Mittagspause | | | |
 | 13:15 | 14:00 | Sessionrunde 3 | | | |
