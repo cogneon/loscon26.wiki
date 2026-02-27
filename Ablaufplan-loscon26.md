@@ -5,6 +5,30 @@ Aufbau
 
 | Start | Ende | Programmpunkt | Verantwortlich | Technik & Ressourcen | Anmerkungen |
 | --- | --- | --- | --- | --- | --- |
-| 08:00 | Orga-Team trifft sich an der Burg | | | | |
+| 08:00 | | Orga-Team trifft sich an der Burg | | | |
+| 09:00 | | Coworking | | | |
+| 11:45 | | Mittagessen | | | Voranmeldung notwendig |
+| 13:00 | | Anmoderation | | | |
+| 13:15 | | Impuls 1 (Simon) | | | |
+| 13:35 | | Impuls 2 (tbd) | | | |
+| 14:00 | | Pause | | | |
+| 14:15 | | Aktivierung? | | | |
+| 14:30 | | Makeathon | | | |
+| 16:30 | | Pause | | | |
+| 17:00 | | Lightning Talks | | | |
+| 18:00 | | Abendessen | | | |
+| 19:00 | | Self-Organized Sessions | | | Max. 3 Runden je 45 Minuten in den 4 Breakout-Räumen |
+| 20:00 | | Spiel? | | | |
+| 22:00 | | Ende | | | |
 
 ## Tag 2
+
+| Start | Ende | Programmpunkt | Verantwortlich | Technik & Ressourcen | Anmerkungen |
+| --- | --- | --- | --- | --- | --- |
+| 08:00 | | Orga-Team trifft sich an der Burg | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
