@@ -22,7 +22,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
    - 31.03.: Ende Frühbucherpreis
    - 30.04.: Ende CfP
    - 11.05.: Programm Version 1.0 (2 Impulse, 10 Lightning Talks, 8 Talks/Workshops)
-   - 18.06.: Vorab-Webkonferenz (13-14h)
+   - 18.06.: Vorab-Webkonferenz (13-14h) + Discord Session (14-15h)?
    - 23./24.06.: loscon26
 - Fahrplan für Tag 1 und 2 für pretalx ([Ablaufplan](https://github.com/cogneon/loscon26/wiki/Ablaufplan-loscon26))
 - Testphase Makeathon im April?
