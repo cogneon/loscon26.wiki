@@ -6,11 +6,17 @@
 - Lessons Learned von [loscon24](https://pad.cogneon.io/p/r.2b3b1e8aa3b1fb95627853a355ecb5cc) und [loscon25](https://github.com/cogneon/loscon25/wiki/Lessons-Learned)
 
 # Orga-Calls 
-Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams statt:
+Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams statt ([ICS-Datei](https://cloud.cogneon.de/s/rQ75HixTab8doay) mit Einwahldaten):
 
 ## 11.07. (Retro)
 
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
+
+## 27.02.
+
+- Terminplanung Meilensteine bis zur loscon26
+- Fahrplan für Tag 1 und 2 für pretalx
+- Kommunikation von jetzt bis Ende März
 
 ## 20.02.
 
