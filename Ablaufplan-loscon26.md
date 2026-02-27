@@ -19,16 +19,21 @@ Aufbau
 | 18:00 | | Abendessen | | | |
 | 19:00 | | Self-Organized Sessions | | | Max. 3 Runden je 45 Minuten in den 4 Breakout-Räumen |
 | 20:00 | | Spiel? | | | |
-| 22:00 | | Ende | | | |
+| 22:00 | | Ende Tag 1 | | | |
 
 ## Tag 2
 
 | Start | Ende | Programmpunkt | Verantwortlich | Technik & Ressourcen | Anmerkungen |
 | --- | --- | --- | --- | --- | --- |
 | 08:00 | | Orga-Team trifft sich an der Burg | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
+| 09:00 | | Anmoderation und Sessionplanung | | | 8 Sessions |
+| 09:45 | | Pause | | | |
+| 10:00 | 10:45 | Sesionrunde 1 | | | |
+| 11:00 | 11:45 | Sessionrunde 2 | | | |
+| 11:45 | | Mittagspause | | | |
+| 13:15 | 14:00 | Sessionrunde 3 | | | |
+| 14:15 | 15:00 | Sessionrunde 4 | | | |
+| 15:15 | | Gemeinsamer Abschluss | | | |
+| 16:00 | | Ende Tag 2 | | | |
+| 16:00 | 18:00 | Abbau | | | |
+| 18:00 | | Abendessen Orga-Team | | | Für alle, die noch da bleiben |
