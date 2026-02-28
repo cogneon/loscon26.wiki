@@ -33,9 +33,9 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 **ToDO:**
 
 - [ ] Termin mit Info für Session-Owner und Podcastende (in der Woche vor der loscon).
-- [ ] Infotermin für Satelliten
+- [ ] Infotermin für Satelliten planen
 - [ ] Kommunikation von jetzt bis Ende März (extra Termin)
-- [ ] Meilensteine und Aufgaen in Issues überführen (Simon)
+- [ ] Meilensteine und Aufgaben in Issues überführen (Simon)
 
 ## 20.02.
 
