@@ -5,9 +5,9 @@ Wir treffen uns optional um 11:30h in der Akademie zum Mittagessen und fahren da
 | Name | Wo? | Tag 0 | Tag 1 | Tag 2 | Abbau | Abendessen | Bemerkung |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Anke | | | | | | | |
-| Benedikt | vor Ort | | | | | | |
+| Benedikt | vor Ort | ✅ | ✅ | ✅ | ✅ | | |
 | Brigitte | | | | | | | |
-| Christian | vor Ort | ❌ | ✅ | ✅| ❌ | ❌ | | |
+| Christian | vor Ort | ❌ | ✅ | ✅ | ❌ | ❌ | | |
 | Doris | Online | | | | | | |
 | Ellen | | | | | | | |
 | Felix |vor Ort | ✅| ✅|✅ |❌ |❌ |Tag 0 ab 13-14 h in der Burg |
@@ -19,7 +19,7 @@ Wir treffen uns optional um 11:30h in der Akademie zum Mittagessen und fahren da
 | Nicole | Online | | | | | | |
 | Roland | vor Ort | | | | | | |
 | Sabrina | | | | | | | |
-| Sandra | online| |online |online | | | |
+| Sandra | Online| ❌ | ✅ | ✅ | ❌ | ❌ | |
 | Simon | vor Ort | ✅ | ✅ | ✅ | ✅ | ✅ | Tag 0 ab 09:00 in der Akademie |
 | Susann | | | | | | | |
 | Thomas S.| vor Ort | ✅ | ✅ | ✅ | ❌ | ❌ | Tag 0 ab 11:00 in der Akademie |
