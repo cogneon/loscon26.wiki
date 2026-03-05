@@ -13,6 +13,16 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
+## 06.03.
+
+- Merch-Shop ist online, [tragt euch hier ein](https://cloud.cogneon.de/apps/forms/s/moBa6GL8g65TAzSbnGJK5k9Q)
+- Anwesenheiten im [Einsatzplan](https://github.com/cogneon/loscon26/wiki/Einsatzplan)
+- Sandra und Marcel für Content Team auf pretalx eingeladen
+- Bericht Termin Paul zum Promptables-Spiel -> machen wir :)
+- Joschi vom Coderdojo Nürnberg hilft beim Makeathon
+- [Suri-Chatbot](https://flow.cogneon.io/webhook/f56199f0-dfa6-42a1-95b5-673d08e2c458/chat) mit Standard-Baukasten gebaut (n8n + Open WebUI)
+- Sammlung Ideen für CfP (insbesondere Impulsvortrag 2)
+
 ## 27.02.
 
 - Gutscheincode für die Anmeldung angekommen -> ja
