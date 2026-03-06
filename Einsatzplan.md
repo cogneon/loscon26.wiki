@@ -9,7 +9,7 @@ Wir treffen uns optional um 11:30h in der Akademie zum Mittagessen und fahren da
 | Brigitte | | | | | | | |
 | Christian | vor Ort | ❌ | ✅ | ✅ | ❌ | ❌ | | |
 | Doris | Online | | | | | | |
-| Ellen | vor Ort| | | | | | |
+| Ellen | vor Ort|✅ |✅ | ✅| | | |
 | Felix |vor Ort | ✅| ✅|✅ |❌ |❌ |Tag 0 ab 13-14 h in der Burg |
 | Hans | vor Ort | ✅| ✅| ✅|✅ | ✅| |Tag 0 ab 13 Uhr
 | Harald | vor Ort | | | | | | |
