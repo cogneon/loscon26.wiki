@@ -10,4 +10,4 @@ Grundsätzlich: Für "perfectly Hybrid" sorgen. Virtuell und vor Ort Teilnehmend
 ** Eigene Mikro stumm schalten (Rückkopplung). Hier hauptsächlich auf die Raummikros setzen.
 
 # Sessionstart - Der Hybrid Buddy informiert
-* Info was in die Doku kommt -> Etherpad
+* Info was in die Doku kommt -> Markdown-Datei
