@@ -20,7 +20,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Sandra und Marcel für Content Team auf pretalx eingeladen
 - Bericht Termin Paul zum Promptables-Spiel -> machen wir :) -> Susann, Roland, Sabrina
 - Joschi vom Coderdojo Nürnberg hilft beim Makeathon
-- [Suri-Chatbot](https://flow.cogneon.io/webhook/f56199f0-dfa6-42a1-95b5-673d08e2c458/chat) mit Standard-Baukasten gebaut (n8n + Open WebUI)
+- [Suri-Chatbot](https://flow.cogneon.io/webhook/f56199f0-dfa6-42a1-95b5-673d08e2c458/chat) mit Standard-Baukasten gebaut (n8n + Open WebUI) -> [hier Fragen eintragen](https://github.com/cogneon/loscon26/wiki/Eure-Fragen-an-Suri)
 - Sammlung Ideen für CfP (insbesondere Impulsvortrag 2)
 - Assemblies
    - Frank/Linux Hardware, Software (Harald) -> DI Assembly
