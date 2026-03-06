@@ -18,7 +18,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Merch-Shop ist online, [tragt euch hier ein](https://cloud.cogneon.de/apps/forms/s/moBa6GL8g65TAzSbnGJK5k9Q)
 - Anwesenheiten im [Einsatzplan](https://github.com/cogneon/loscon26/wiki/Einsatzplan)
 - Sandra und Marcel für Content Team auf pretalx eingeladen
-- Bericht Termin Paul zum Promptables-Spiel -> machen wir :)
+- Bericht Termin Paul zum Promptables-Spiel -> machen wir :) -> Susann, Roland, Sabrina
 - Joschi vom Coderdojo Nürnberg hilft beim Makeathon
 - [Suri-Chatbot](https://flow.cogneon.io/webhook/f56199f0-dfa6-42a1-95b5-673d08e2c458/chat) mit Standard-Baukasten gebaut (n8n + Open WebUI)
 - Sammlung Ideen für CfP (insbesondere Impulsvortrag 2)
