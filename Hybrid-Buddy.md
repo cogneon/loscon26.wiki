@@ -1,3 +1,4 @@
+[Issue: "Hybride Technik und KI-Integration planen"](https://github.com/cogneon/loscon26/issues/8)
 Hier alle Infos / Aufgaben für Hybrid Buddies
 
 # Aufgaben
