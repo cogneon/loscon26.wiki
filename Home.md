@@ -22,6 +22,8 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Joschi vom Coderdojo Nürnberg hilft beim Makeathon
 - [Suri-Chatbot](https://flow.cogneon.io/webhook/f56199f0-dfa6-42a1-95b5-673d08e2c458/chat) mit Standard-Baukasten gebaut (n8n + Open WebUI)
 - Sammlung Ideen für CfP (insbesondere Impulsvortrag 2)
+- Assemblies
+   - Frank/Linux Hardware, Software (Harald) -> DI Assembly
 
 ## 27.02.
 
