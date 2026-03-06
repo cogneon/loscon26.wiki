@@ -21,5 +21,5 @@ Wir treffen uns optional um 11:30h in der Akademie zum Mittagessen und fahren da
 | Sabrina | | | | | | | |
 | Sandra | Online| ❌ | ✅ | ✅ | ❌ | ❌ | |
 | Simon | vor Ort | ✅ | ✅ | ✅ | ✅ | ✅ | Tag 0 ab 09:00 in der Akademie |
-| Susann | | | | | | | |
+| Susann | Online| | | | | | |
 | Thomas S.| vor Ort | ✅ | ✅ | ✅ | ❌ | ❌ | Tag 0 ab 11:00 in der Akademie |
