@@ -4,4 +4,8 @@ Welche Fragen würdet ihr dem Suri-Chatbot auf der loscon Website stellen (aus d
 - Was soll ich alles zur loscon mitbringen?
 - Welches Programm erwartet mich auf der loscon?
 - Wie komme ich zur loscon?
-- ...
+- Wo finde ich das Programm? (gut beantwortet)
+- Was unterscheidet die loscon vom CLC26? (**keine Antwort**)
+- Wen treffe ich auf der loscon? (gut beantwortet)
+- Was macht die loscon einzigartig? (gut beantwortet)
+- Was muss ich am Tag 1 dabei haben? (**keine Antwort**)
