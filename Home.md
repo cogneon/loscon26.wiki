@@ -19,6 +19,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - New Kid on the Block: [Lern geschehen! Summit](https://lern-geschehen.de/) (Organisator: Masterplan)
 - Info: Flo ist dieses Jahr nicht im Streaming Team dabei
 - Kurzer Blick auf Funktionsweise Issues/Milestones auf Github
+- AI Crowdsourcing: Kategorie von Einzelprompt/Workhack .... Agentic Workflow
 - Verschiebung Vorab-Webkonferenz von 18.06. auf 17.06. - Problem?
 - [CfP](https://pretalx.com/loscon26/cfp) promoten (bisher noch keine Einreichungen), läuft bis Ende April
 - [Satelliten-Konzept](https://loscon.lernos.org/de/loscon-everywhere/) ([#7](https://github.com/cogneon/loscon26/issues/7)) überarbeiten und Satelliten einwerben, was sind die Eckpunkte? Wann machen wir Info-Termin? (Bei größeren Satelliten sollte ein Kümmerer ins Orga Team?)
