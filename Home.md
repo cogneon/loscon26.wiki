@@ -21,7 +21,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Verschiebung Vorab-Webkonferenz von 18.06. auf 17.06. - Problem?
 - [CfP](https://pretalx.com/loscon26/cfp) promoten (bisher noch keine Einreichungen), läuft bis Ende April
 - [Satelliten-Konzept](https://loscon.lernos.org/de/loscon-everywhere/) überarbeiten und Satelliten einwerben, was sind die Eckpunkte? Wann machen wir Info-Termin?
-- [Makeathon](Proof of Concept) - Kata erstellen, Hardware verschicken ([hier Adresse eintragen](https://cloud.cogneon.de/apps/forms/s/WSX2TXFayijMPY8QnQgYnTeW)), im April testen, Retro
+- [Makeathon](https://loscon.lernos.org/de/makeathon/) (Proof of Concept) - Kata erstellen, Hardware verschicken ([hier Adresse eintragen](https://cloud.cogneon.de/apps/forms/s/WSX2TXFayijMPY8QnQgYnTeW)), im April testen, Retro
 - Ankündigung: Treffen Content-Team nächste Woche, hätte gerne Anfang April die Impulsvorträge fix, damit wir damit werben können
 - Ab jetzt autonome Zusammenarbeit in Teams (dafür auch extra Kanäle in Discord), Freitag-Termin für Sync und offene Fragen
 
