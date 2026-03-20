@@ -25,6 +25,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - [Makeathon](https://loscon.lernos.org/de/makeathon/) (Proof of Concept) - Kata erstellen, Hardware verschicken ([hier Adresse eintragen](https://cloud.cogneon.de/apps/forms/s/WSX2TXFayijMPY8QnQgYnTeW)), im April testen, Retro ([#3](https://github.com/cogneon/loscon26/issues/3))
 - Ankündigung: Treffen Content-Team nächste Woche, hätte gerne Anfang April die Impulsvorträge fix, damit wir damit werben können ([#4](https://github.com/cogneon/loscon26/issues/4))
 - Ab jetzt autonome Zusammenarbeit in Teams (dafür auch extra Kanäle in Discord), Freitag-Termin für Sync und offene Fragen
+- Nächster Orga-Call Test "Teams Immersive Event" (Kandidat für Abendevent)
 
 ## 06.03.
 
