@@ -11,7 +11,7 @@ Grundsätzlich: Für "perfectly Hybrid" sorgen. Virtuell und vor Ort Teilnehmend
 
 # Vorbereitung
 * Technikcheck
-* > Läuft der 
+* > Läuft der Rechner / Beamer etc.
 
 # Sessionstart - Der Hybrid Buddy informiert
 * Info was in die Doku kommt -> Markdown-Datei
