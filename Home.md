@@ -13,6 +13,18 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
+## 20.03.
+
+- Erfahrungen Corporate Learning Camp Hamburg (Hybrides "Selbstfahrerstudio" -> cool, aber Risiko, BBB in Sessions hat gut funktioniert, wenig Rahmenprogramm für Online-Tln.)
+- New Kid on the Block: [Lern geschehen! Summit](https://lern-geschehen.de/) (Organisator: Masterplan)
+- Info: Flo ist dieses Jahr nicht im Streaming Team dabei
+- Verschiebung Vorab-Webkonferenz von 18.06. auf 17.06. - Problem?
+- [CfP](https://pretalx.com/loscon26/cfp) promoten (bisher noch keine Einreichungen), läuft bis Ende April
+- [Satelliten-Konzept](https://loscon.lernos.org/de/loscon-everywhere/) überarbeiten und Satelliten einwerben, was sind die Eckpunkte? Wann machen wir Info-Termin?
+- [Makeathon](Proof of Concept) - Kata erstellen, Hardware verschicken ([hier Adresse eintragen](https://cloud.cogneon.de/apps/forms/s/WSX2TXFayijMPY8QnQgYnTeW)), im April testen, Retro
+- Ankündigung: Treffen Content-Team nächste Woche, hätte gerne Anfang April die Impulsvorträge fix, damit wir damit werben können
+- Ab jetzt autonome Zusammenarbeit in Teams (dafür auch extra Kanäle in Discord), Freitag-Termin für Sync und offene Fragen
+
 ## 06.03.
 
 - Merch-Shop ist online, [tragt euch hier ein](https://cloud.cogneon.de/apps/forms/s/moBa6GL8g65TAzSbnGJK5k9Q)
