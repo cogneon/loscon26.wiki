@@ -9,11 +9,11 @@ Welche Fragen würdet ihr dem Suri-Chatbot auf der loscon Website stellen (aus d
 - Wen treffe ich auf der loscon? (gut beantwortet)
 - Was macht die loscon einzigartig? (gut beantwortet)
 - Was muss ich am Tag 1 dabei haben? (**keine Antwort**)
-- Für wen ist die losCon die perfekte Veranstaltung?
-- Kann ich mit vegetarischer oder veganer Ernährungsweise gut teilnehmen?
-- Ist die Location barrierefrei zum Beispiel auf Gehbehinderung vorbereitet?
-- Wo kann ich meine Session einreichen?
-- Gibt es einen Dress Code?
-- Was sind die 'Satelliten'?
+- Für wen ist die losCon die perfekte Veranstaltung? (gut beantwortet)
+- Kann ich mit vegetarischer oder veganer Ernährungsweise gut teilnehmen? (**keine Antwort**)
+- Ist die Location barrierefrei zum Beispiel auf Gehbehinderung vorbereitet?  (knapp gut beantwortet)
+- Wo kann ich meine Session einreichen? (gut beantwortet)
+- Gibt es einen Dress Code? (**keine Antwort**)
+- Was sind die 'Satelliten'? (gute beantwortet)
 - Was bringt mir die Teilnahme an der losCon?
-- Gibt es eine Kinderbetreuung?
+- Gibt es eine Kinderbetreuung? (**keine Antwort**)
