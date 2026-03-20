@@ -19,11 +19,11 @@ Grundsätzlich: Für "perfectly Hybrid" sorgen. Virtuell und vor Ort Teilnehmend
 # Sessionverlauf
 * Vor Ort darauf achten, dass ins Mikro gesprochen wird
 * Wurfmikro (Würfel) verwenden
-* Sessiongeber ggf. das Hnd- / Ansteckmikro
+* Sessiongeber ggf. das Hand- / Ansteckmikro
 
 ## Sessionsupport (optional)
 Sehr praktisch für virtuell Teilnehmende ist, wenn sprechende Personen vor Ort in der Kamra erkennbar sind. Die erffordert ggf. eine:n 2. HB mit mobiler Kamera / eingewähltem Smartphone - quasi das "Kamerakind".
 
 # Nach der Session
-* Mikros laden - sofern nicht gleich die nächsste Session startet
+* Mikros laden - sofern nicht gleich die nächste Session startet
 * 
