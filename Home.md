@@ -15,7 +15,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 
 ## 20.03.
 
-- Erfahrungen Corporate Learning Camp Hamburg (Hybrides "Selbstfahrerstudio" -> cool, aber Risiko, BBB in Sessions hat gut funktioniert, wenig Rahmenprogramm für Online-Tln.und link für Online Conversation wurde kaum genutzt, Mikros in Würfel manchmal nicht funktioniert, ein Session Raum ohne Technik - Notlösung oder Konzept?)
+- Erfahrungen Corporate Learning Camp Hamburg (Hybrides "Selbstfahrerstudio" -> cool, aber Risiko, 2 Kameras separat einwählen (auf Benennung achten), BBB in Sessions hat gut funktioniert, wenig Rahmenprogramm für Online-Tln.und link für Online Conversation wurde kaum genutzt, Mikros in Würfel manchmal nicht funktioniert, ein Session Raum ohne Technik - Notlösung oder Konzept?)
 - New Kid on the Block: [Lern geschehen! Summit](https://lern-geschehen.de/) (Organisator: Masterplan)
 - Info: Flo ist dieses Jahr nicht im Streaming Team dabei
 - Kurzer Blick auf Funktionsweise Issues/Milestones auf Github
