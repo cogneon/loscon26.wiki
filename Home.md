@@ -13,6 +13,17 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
+## 27.03.
+- Test Teams Immersive Meeting (2D/3D) als Kandidat für informellen Austausch Abendveranstaltung
+- Stand Anmeldungen: 36 (26/10)
+- Stand Programm (CfP): 3 (LT: 1, V: 0, W: 2, P: 0) -> Leute direkt ansprechen
+- Stand AI Crowdsourcing: 5 -> Anschieben
+- Makeathon PoC: Versand DIY LED-Lampe Kits Anfang kommender Woche an Doris, Heidi, Ellen, Thomas
+- Kurzer Status aus den Teams
+- Sammlung Kandidat:innen Impulsvortrag
+- Info: Update Streaming Equipment -> massive Vereinfachung :-) (4K, PTZ, Rolle Kameraperson entfällt)
+- Nächster Orga-Call: Donnerstag (wg. Karfreitag)?
+
 ## 20.03.
 
 - Erfahrungen Corporate Learning Camp Hamburg (Hybrides "Selbstfahrerstudio" -> cool, aber Risiko, 2 Kameras separat einwählen (auf Benennung achten), BBB in Sessions hat gut funktioniert, wenig Rahmenprogramm für Online-Tln.und link für Online Conversation wurde kaum genutzt, Mikros in Würfel manchmal nicht funktioniert, ein Session Raum ohne Technik - Notlösung oder Konzept?)
