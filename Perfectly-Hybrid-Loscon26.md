@@ -33,3 +33,6 @@ Offen: Welche Rolle spielt pretalx nach dem Event? Prozess Nachbereitung definie
 - Online Anbindung noch verbesserungsbedürftig "Wie können die onliner am Catering teilnehmen :-)?
 - Satelliten einbinden erfordert neue Konzepte
 - Ansprüche nochmal in einem (Sub-)Team definieren
+
+Links:
+https://www.gadgetgedanken.de/2025/07/hybride-meeting-kit/
