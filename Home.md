@@ -120,7 +120,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Kata schreibe
 - Prototype testen (Team + Thomas, Nicole, Roland, Susann, Christian?)
 
-### Satelliten & Community Team (Ellen, Nicole, Achim, Susan):**
+### Satelliten & Community Team (Ellen, Nicole, Achim, Susan, Felix):
 (inkl. Promo & Kommunikation oder extra?)
 
 - Bestehende Satelliten:
