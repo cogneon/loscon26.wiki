@@ -18,7 +18,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Stand Anmeldungen: 36 (26/10)
 - Stand Programm (CfP): 3 (LT: 1/10, V: 0/4, W: 2/4, P: 0/4) -> Leute direkt ansprechen
 - Stand AI Crowdsourcing: 5 -> Anschieben
-- Makeathon PoC: Versand DIY LED-Lampe Kits Anfang kommender Woche an Doris, Heidi, Ellen, Thomas, Marina, Nicole
+- Makeathon PoC: Versand DIY LED-Lampe Kits Anfang kommender Woche an Doris, Heidi, Ellen, Thomas, Marina, Nicole, Felix
 - Feedback Suri Chatbot (wichtig: kein Automatismus bei Update Infoseiten)
 - Kurzer Status aus den Teams
 - Sammlung Kandidat:innen Impulsvortrag
