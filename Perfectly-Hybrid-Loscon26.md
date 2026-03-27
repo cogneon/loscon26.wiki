@@ -28,8 +28,9 @@ Konzept erstellen und testen (z.B. mit KnowTouch Inhalten 2016 und 2018)
 Offen: Übergreifende Auswertung für die Abschlussrunde (Beispiel Digicamp: 3 "Key Takeaways", auf das das Publikum reagieren konnte).
 Offen: Welche Rolle spielt pretalx nach dem Event? Prozess Nachbereitung definieren
 
+=====================================================
 
-Erstes kurze Meeting Thomas und Hans:
+27. 3. 2026 Erstes kurze Meeting Thomas und Hans:
 - Online Anbindung noch verbesserungsbedürftig "Wie können die onliner am Catering teilnehmen :-)?
 - Satelliten einbinden erfordert neue Konzepte
 - Ansprüche nochmal in einem (Sub-)Team definieren
