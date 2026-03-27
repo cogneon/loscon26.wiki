@@ -7,7 +7,10 @@ Bisher Discord geplant, Diskussion zu Altersverifikation beobachten (für die Zu
 Discord Server konfigurieren
 Mastodon-Push, passend zur Aktion #DigitalIndependenceDay
 Idee: "Tinder-Ansatz" für die virtuelle Vorstellungsrunde, Vorstellung in Discord-Kanal, KI-basiertes Matching (Alternativ: bei DATEV haben wir aus Vorstellungsrunde eine Themen-Mindmap gemacht)
+
 Hybride Breakout-Räume:
+hier gibt es eine Seite:
+https://github.com/cogneon/loscon26/wiki/Hybrid-Buddy
 
 Toolset: Beamer von der Burg, Hybrid Meeting Kits von uns (Ubuntu-PCs, Helium-Browser für Teams, Würfelmikros, Raumkamera)
 Room Buddy Doku erstellen (Aufgabenbeschreibung, Sushi-Card-Prinzip damit wir die auch im Raum auslegen können)
