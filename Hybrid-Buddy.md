@@ -15,6 +15,8 @@ Grundsätzlich: Für "perfectly Hybrid" sorgen. Virtuell und vor Ort Teilnehmend
 
 # Sessionstart - Der Hybrid Buddy informiert
 * Info was in die Doku kommt -> Markdown-Datei
+* Teilnehmende vor Ort sprechen nur in das (Wurf)Mikrofon - Eigene Mikros stumm schalten, um Rückkopplung zu vermeiden.
+* gerne Kameras anschalten (auch vor Ort) - perfectly Hybrid
 
 # Sessionverlauf
 * Vor Ort darauf achten, dass ins Mikro gesprochen wird
