@@ -10,8 +10,11 @@ Grundsätzlich: Für "perfectly Hybrid" sorgen. Virtuell und vor Ort Teilnehmend
 * > Eigenes Mikro stumm schalten (Rückkopplung). Hier hauptsächlich auf die Raummikros setzen.
 
 # Vorbereitung
-* Technikcheck
-* > Läuft der Rechner / Beamer etc.
+## Technikcheck
+* Läuft der Rechner / Beamer etc.
+* Sind die Mikros geladen und mit dem Rechner verbunden
+* Wurfmikro: Ein Lavaliermikro mindestens in einem Würfel
+* Raumkamera: Sind alle Plätze im Raum sichtbar
 
 # Sessionstart - Der Hybrid Buddy informiert
 * Info was in die Doku kommt -> Markdown-Datei
