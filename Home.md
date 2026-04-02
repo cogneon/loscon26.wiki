@@ -17,6 +17,10 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 Heute ist nur ein loser Treff einen Tag vorverschoben wegen Feiertag.
 
 - Erfahrungen zum Makeathon (LED-Ring)
+   - Heidi: Kommentar unter https://github.com/cogneon/loscon26/issues/3#issuecomment-4175573425
+   - Thomas: ESP startet im Sekundentakt neu -> Reset mit Hardware-Taste + Boot-Kombination
+   - USB-Kabeltester mitnehmen (Simon)
+   - Kommentare im Discord #makeathon durchgehen und in Tipps/Known Issues dokumentieren
 - Gesprächsstand Satelliten
 
 ## 27.03.
