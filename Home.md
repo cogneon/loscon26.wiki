@@ -13,6 +13,12 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
+## 02.04.
+Heute ist nur ein loser Treff einen Tag vorverschoben wegen Feiertag.
+
+- Erfahrungen zum Makeathon (LED-Ring)
+- Gesprächsstand Satelliten
+
 ## 27.03.
 - Test Teams Immersive Meeting (2D/3D) als Kandidat für informellen Austausch Abendveranstaltung
 - Stand Anmeldungen: 36 (26/10)
