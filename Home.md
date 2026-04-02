@@ -21,6 +21,7 @@ Heute ist nur ein loser Treff einen Tag vorverschoben wegen Feiertag.
    - Thomas: ESP startet im Sekundentakt neu -> Reset mit Hardware-Taste + Boot-Kombination
    - USB-Kabeltester mitnehmen (Simon)
    - Kommentare im Discord #makeathon durchgehen und in Tipps/Known Issues dokumentieren
+   - Hinweis, dass entweder/oder (WOKI braucht man bei Hardware nicht)
 - Gesprächsstand Satelliten
 
 ## 27.03.
