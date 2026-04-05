@@ -235,7 +235,7 @@ Der HB oder die Moderation sagt zu Beginn immer kurz:
 - offene Punkte für Nachnutzung festhalten
     
 
-Das passt gut zu eurem geplanten Markdown-/Pad-basierten Doku-Ansatz für KI-Nachbereitung.  
+Das passt gut zum Markdown-/Pad-basierten Doku-Ansatz für KI-Nachbereitung.  
 
 ## **9. Konkrete Checkliste für den Aufbau vor einer Session**
 
