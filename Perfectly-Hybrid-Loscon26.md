@@ -15,9 +15,7 @@ Toolset: Beamer von der Burg, Hybrid Meeting Kits von uns (Ubuntu-PCs, Helium-Br
 Room Buddy Doku erstellen (Aufgabenbeschreibung, Sushi-Card-Prinzip damit wir die auch im Raum auslegen können)
 Room Buddy "Schichten" definieren und Room Buddys finden
 Onboarding Roombuddys durchführen
-Idee: Pads pro Raum f
-[Literaturanalyse zu perfectly hybrid.md](https://github.com/user-attachments/files/26490332/Literaturanalyse.zu.perfectly.hybrid.md)
-ür Doku, könnte leichter als Whiteboards in KI-Doku einfließen (Whiteboard ganz weglassen?)
+Idee: Pads pro Raum für Doku, könnte leichter als Whiteboards in KI-Doku einfließen (Whiteboard ganz weglassen?)
 Nicole: Grundsätzlich gut, Onliner haben wenig mitgeschrieben (schwächt das den Discord Kanal?) to be discussed
 KI-basierte Dokumentation:
 
@@ -41,6 +39,9 @@ https://www.gadgetgedanken.de/2025/07/hybride-meeting-kit/
 
 
 =============================================================
+
+[Literaturanalyse zu perfectly hybrid.md](https://github.com/user-attachments/files/26490332/Literaturanalyse.zu.perfectly.hybrid.md)
+
 
 Idee: Einen Raum ausstatten nach dem Prinzip des Mirroring. Hier ist das Design
 
