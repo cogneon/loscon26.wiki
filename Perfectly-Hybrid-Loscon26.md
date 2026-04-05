@@ -39,10 +39,11 @@ https://www.gadgetgedanken.de/2025/07/hybride-meeting-kit/
 
 
 =============================================================
+
 Idee: Einen Raum ausstatten nach dem Prinzip des Mirroring. Hier ist das Design
 
 
- **konkretes Raumdesign für einen hybriden Breakout-Raum der loscon26**, abgeleitet aus  dem Mirror-Campus-Gedanken.
+ ### Konkretes Raumdesign für einen hybriden Breakout-Raum der loscon26**, abgeleitet aus  dem Mirror-Campus-Gedanken.
 
 ## **1. Zielbild des Raums**
 
