@@ -42,7 +42,7 @@ https://www.gadgetgedanken.de/2025/07/hybride-meeting-kit/
 
 [Literaturanalyse zu perfectly hybrid.md](https://github.com/user-attachments/files/26490332/Literaturanalyse.zu.perfectly.hybrid.md)
 
-
+[text](url)
 Idee: Einen Raum ausstatten nach dem Prinzip des Mirroring. Hier ist das Design
 
 
@@ -289,3 +289,4 @@ Das passt gut zum Markdown-/Pad-basierten Doku-Ansatz für KI-Nachbereitung. 
 - Link im Raum und online bekannt?
     
 - Am Ende 3–5 Kernaussagen festhalten?
+[Weitere Lliteraturanalye.md](https://github.com/user-attachments/files/26581449/Weitere.Lliteraturanalye.md)
