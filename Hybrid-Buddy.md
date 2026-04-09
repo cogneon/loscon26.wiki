@@ -35,7 +35,7 @@ Sehr praktisch für virtuell Teilnehmende ist, wenn sprechende Personen vor Ort 
 
 
 
-_________
+
 ***
 
 ### Spontannotizen aus Gespräch 09.04.
@@ -60,7 +60,6 @@ _________
 * Im Satellit gibt es noch eine organisatorische Komponenten, dass man den Sessionplan aushängt und sich die Satelliten-TN für die Sessions "eintragen", damit die Satellit-Räumlichkeiten für die Sessions verplant werden können
 * Wir müssen die Rollenbeschreibungen auch in die Kommunikation reinnehmen => in den Info-Termin für die Satelliten, in die Vorabkonferenz, als asynchrone Info für die Sessiongeber (zur Prep) (aufpassen, dass ein Teil erst am zweiten Tag feststehen)
 * haben Roombuddies auch Moderationsfunktion => Timer, Pinnen, Sichtbarkeit, etc.
-
 
 
 
