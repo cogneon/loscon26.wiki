@@ -39,15 +39,18 @@ Sehr praktisch für virtuell Teilnehmende ist, wenn sprechende Personen vor Ort 
 _________
 ### Spontannotizen aus Gespräch 09.04.
 
-*** Meta-Ziel: Hybriden Muskel trainieren**
-*** Haltung stärken: ich bin hier hybrid, was bedeutet das für mein Mindset
+* ** Meta-Ziel: Hybriden Muskel trainieren**
+* **Haltung stärken: ich bin hier hybrid, was bedeutet das für mein Mindset**
 
 * 2 Bildschirme vor Ort => 1 für die Onliner, 1 für die Präsentation
 * Satelliten auch mitdenken => die brauchen auch ein Hybrid Buddy Konzept
 * Hauptveranstaltung in der Burg, 10 Satelliten (sind diese auch schon so weit, dass sie die Technik zur Verfügung stellen können?)
 * Schwenkbare Kameras sind eine Herausforderung für die TN, weil die Menschen vor Ort sich anders verhalten müssen 
 * Soziale Probleme nicht mit Technik lösen => Beschreibungen/Wissen runterschreiben, was Tipps&Tricks sind für die TN vor Ort + Roombuddy + Owner Satellit
-* Infos wie:wenn du in der Session bist, sei in der Session, mach deine Kamera an, zeig dich etc. 
+* Infos wie:
+> * wenn du in der Session bist, sei in der Session, mach deine Kamera an, zeig dich etc.
+> * Einleitung: Haltung / Mindset / Rolle
+> * Technik 
 * Satelliten-Sessiongeber haben den gleichen Status wie ein Online Sessiongeber => es braucht die Verbindung zur onsite-Veranstaltung durch einen Raumbuddy
 * Idee Simon: Aufteilung aus https://loscon.lernos.org/de/hmk/ kann man als Start nehmen => dann könnte das HMK wieder "alleine" stehen 
 * Die Buddies brauchen jeweils eine eigene Info/Checklist => Room-Buddy, Online-TN, Offline-TN, Satellit-Buddy
