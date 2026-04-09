@@ -35,8 +35,9 @@ Sehr praktisch für virtuell Teilnehmende ist, wenn sprechende Personen vor Ort 
 
 
 
-
 _________
+***
+
 ### Spontannotizen aus Gespräch 09.04.
 
 * ** Meta-Ziel: Hybriden Muskel trainieren**
@@ -51,6 +52,8 @@ _________
 > * wenn du in der Session bist, sei in der Session, mach deine Kamera an, zeig dich etc.
 > * Einleitung: Haltung / Mindset / Rolle
 > * Technik 
+> * Hol dir Hilfe, nutz den Roombuddy, frag nach einem Timer
+> * 
 * Satelliten-Sessiongeber haben den gleichen Status wie ein Online Sessiongeber => es braucht die Verbindung zur onsite-Veranstaltung durch einen Raumbuddy
 * Idee Simon: Aufteilung aus https://loscon.lernos.org/de/hmk/ kann man als Start nehmen => dann könnte das HMK wieder "alleine" stehen 
 * Die Buddies brauchen jeweils eine eigene Info/Checklist => Room-Buddy, Online-TN, Offline-TN, Satellit-Buddy
@@ -61,4 +64,6 @@ _________
 
 
 
+***
 
+* neuer Gedanke: Rollen + lernOS Pat:innen => Onboarding, mit in die Moderation aufnehmen
