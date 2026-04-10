@@ -16,7 +16,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 ## 10.04.
 - Status Anmeldungen: 73 (54/19)
 - Status Programm (CfP): 7 (LT: 2/10, V: 1/4, W: 4/4, P: 0/4) -> Leute direkt ansprechen
-- Status AI Crowdsourcing: 9/100
+- Status AI Crowdsourcing: 9/100 -> Infoseite dazu anlegen in Vorbereitung (Simon)
 - Status [Next Actions](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen%20label%3ANextAction)
 - Update Next-Action-Liste (+ KI-basierte Doku, + Hybride Technik inkl. Doku Rollen)
 - Nächster Orga-Call: Donnerstag statt Freitag (Simon hat Workshop am Freitag)
