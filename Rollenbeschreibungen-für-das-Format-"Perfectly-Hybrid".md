@@ -1,5 +1,5 @@
 # Rollen im Perfectly-Hybrid-Setting der loscon26
-(Strachregelung: noch nicht gegendert. The room buddy, the session owner...)
+(Sprachregelung: noch nicht gegendert. The room buddy, the session owner...)
 
 Die loscon26 versteht Hybridität nicht als Nebenaspekt der Veranstaltung, sondern als zentrales Gestaltungsprinzip. Ziel ist es, Teilnehmenden vor Ort auf der Burg, in Satelliten und online möglichst gleichwertige Teilhabe am gemeinsamen Lern- und Arbeitsprozess zu ermöglichen.
 
@@ -129,7 +129,7 @@ Der Session Owner trägt besondere Verantwortung dafür, dass Hybridität nicht 
 
 - keine Methoden verwenden, die nur vor Ort sinnvoll funktionieren, ohne eine gleichwertige Alternative mitzudenken
 - analoge Hilfsmittel wie Stellwände, Karten oder Raumarbeit nur einsetzen, wenn ihre Inhalte auch online nachvollziehbar sind
-- technische Sonderwünsche nicht erst unmittelbar vor der Session formulieren, sondern rechtzeigig bei Orga anmelden
+- technische Sonderwünsche nicht erst unmittelbar vor der Session formulieren, sondern rechtzeitig bei Orga anmelden
 - im Zweifel einfache und robuste Formate bevorzugen
 
 ### Aufgaben nach der Session
@@ -155,7 +155,7 @@ In kleineren Satelliten kann diese Rolle in Personalunion mit einem Satelliten B
 
 ### Grundhaltung
 
-Der Satelliten Owner denkt den Satelliten nicht als unabhängige Parallelveranstaltung, sondern als Teil derselben loscon. Er sorgt lokal dafür, dass die Veranstaltung am Satelliten anschlussfähig bleibt, dass Rollen geklärt sind und dass die Teilnehmenden Orientierung, Räume und Unterstützung erhalten.
+Der Satelliten Owner denkt den Satelliten nicht als unabhängige Parallelveranstaltung, sondern als Teil derselben Loscon. Er sorgt lokal dafür, dass die Veranstaltung am Satelliten anschlussfähig bleibt, dass Rollen geklärt sind und dass die Teilnehmenden Orientierung, Räume und Unterstützung erhalten.
 
 ### Aufgaben vor der Veranstaltung
 
