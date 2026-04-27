@@ -1,16 +1,16 @@
 # Rollen im Perfectly-Hybrid-Setting der loscon26
 (Sprachregelung: noch nicht gegendert. The room buddy, the session owner...)
 
-Die loscon26 versteht Hybridität nicht als Nebenaspekt der Veranstaltung, sondern als zentrales Gestaltungsprinzip. Ziel ist es, Teilnehmenden vor Ort auf der Burg, in Satelliten und online möglichst gleichwertige Teilhabe am gemeinsamen Lern- und Arbeitsprozess zu ermöglichen.
+Die loscon26 versteht Hybridität nicht als Nebenaspekt der Veranstaltung, sondern als zentrales Gestaltungsprinzip. Ziel ist es, Teilnehmenden vor Ort auf der Burg, Online und in Satelliten eine möglichst gleichwertige Teilhabe am gemeinsamen Lern- und Arbeitsprozess zu ermöglichen.
 
-Dafür braucht es neben passender Technik vor allem klare Rollen, gemeinsame Erwartungen und ein hybrides Mindset. Die folgenden Rollenbeschreibungen dienen dazu, Verantwortlichkeiten zu klären, Orientierung zu geben und die Vorbereitung sowie Durchführung hybrider Sessions verlässlich zu unterstützen.
+Dafür braucht es neben passender Technik vor allem klare Rollen, gemeinsame Erwartungen und ein hybrides Mindset aller Beteiligten. Die folgenden Rollenbeschreibungen dienen dazu, Verantwortlichkeiten zu klären, Orientierung zu geben und die Vorbereitung sowie Durchführung hybrider Sessions verlässlich zu unterstützen.
 
 ## Grundprinzipien für alle Rollen
 
 - Wir gestalten **eine gemeinsame Veranstaltung**, nicht getrennte Teilveranstaltungen für Präsenz, Satelliten und Online.
 - Technik unterstützt das hybride Erlebnis, ersetzt aber keine Aufmerksamkeit, Rücksichtnahme und gute Vorbereitung.
-- Soziale Probleme sollen nicht primär technisch gelöst werden. Gute Hybridität entsteht vor allem durch Haltung, Rollenklärung und bewusstes Verhalten.
-- Alle Beteiligten tragen Mitverantwortung dafür, dass andere gesehen, gehört und einbezogen werden.
+- Soziale Probleme sollen nicht primär technisch gelöst werden. Gute Hybridität entsteht vor allem durch (innere) Haltung, (äußeres) Verhalten und Rollenklärung.
+- Alle Beteiligten tragen Mitverantwortung dafür, dass Andere gesehen, gehört und einbezogen werden.
 - Das Ziel ist nicht technische Perfektion, sondern eine robuste, lernförderliche und faire Beteiligung aller.
 
 ---
@@ -19,11 +19,11 @@ Dafür braucht es neben passender Technik vor allem klare Rollen, gemeinsame Erw
 
 ### Zweck der Rolle
 
-Der Room Buddy sorgt in hybriden Sessions dafür, dass Online-Teilnehmende und zugeschaltete Satelliten nicht „mitlaufen“, sondern aktiv am gemeinsamen Geschehen teilhaben können. Er sichert die Anschlussfähigkeit zwischen dem physischen Raum und der Online-Perspektive und hilft dabei, dass aus einer Session im Raum eine tatsächlich hybride Session wird.
+Der Room Buddy sorgt in hybriden Sessions dafür, dass Online-Teilnehmende und zugeschaltete Satelliten nicht passiv „mitlaufen“, sondern aktiv am gemeinsamen Geschehen teilhaben können. Er sichert die Anschlussfähigkeit zwischen dem physischen Raum und der Online-Perspektive und hilft dabei, dass aus einer Session im Raum eine tatsächlich hybride Session wird.
 
 ### Grundhaltung
 
-Der Room Buddy handelt aus der Perspektive gleichwertiger Teilhabe. Er denkt die Online-Seite mit, beobachtet mögliche Ausschlüsse und greift unterstützend ein, wenn Wortmeldungen, Fragen oder Probleme sonst untergehen würden. Er ist nicht nur technische Hilfsperson, sondern Ermöglicher von Sichtbarkeit, Hörbarkeit und Beteiligung.
+Der Room Buddy handelt aus der Perspektive einer Vermittler-Rolle. Er ist die Hauptunterstützung für Sessiongebende im Veranstaltungsraum, denkt die Online-Seite mit, beobachtet mögliche Ausschlüsse und greift unterstützend ein, wenn Wortmeldungen, Fragen oder Probleme sonst untergehen würden. Er ist nicht nur technische Hilfsperson, sondern Ermöglicher von Sichtbarkeit, Hörbarkeit und Beteiligung.
 
 ### Kernaufgaben vor der Session
 
@@ -46,7 +46,7 @@ Der Room Buddy handelt aus der Perspektive gleichwertiger Teilhabe. Er denkt die
 ### Kernaufgaben zu Beginn der Session
 
 - darauf achten, dass die Session technisch sauber startet
-- Teilnehmende im Raum kurz auf wichtige Regeln hinweisen, z. B.:
+- Teilnehmende im Raum kurz an wichtige Regeln erinnern, z. B.:
   - bitte direkt ins Mikrofon sprechen
   - eigene Mikros stumm schalten, um Rückkopplungen zu vermeiden
   - gerne Kamera einschalten, auch vor Ort, wenn das Setting es erlaubt
@@ -58,12 +58,12 @@ Der Room Buddy handelt aus der Perspektive gleichwertiger Teilhabe. Er denkt die
 - Online-Wortmeldungen, Chat und Hinweise im Blick behalten
 - ggf. als Sprachrohr der Online-Teilnehmenden im Raum fungieren
 - darauf achten, dass vor Ort tatsächlich ins Mikro gesprochen wird
-- den Session Owner bei Bedarf entlasten, insbesondere wenn dieser fachlich und moderativ stark gebunden ist
+- Session Owner bei Bedarf entlasten, insbesondere wenn diese Person fachlich und moderativ stark gebunden ist
 - bei Bedarf moderativ unterstützen, z. B.:
   - auf virtuelle Handmeldungen hinweisen
   - Sichtbarkeit relevanter Personen herstellen
   - Fokus oder Pinning in Teams unterstützen
-  - auf faire Beteiligung zwischen Raum und Online achten
+  - auf eine faire Beteiligung zwischen Raum und Online achten
 - pragmatisch eingreifen, wenn technische oder prozessuale Probleme die Beteiligung behindern
 
 ### Optionale Zusatzaufgaben
@@ -85,7 +85,7 @@ Je nach Setting, Raumgröße und vorhandenen Personen können zusätzliche Aufga
 
 ### Abgrenzung der Rolle
 
-Der Room Buddy ist nicht für den inhaltlichen Erfolg der Session verantwortlich. Diese Verantwortung liegt beim Session Owner und den Teilnehmenden. Der Room Buddy sorgt dafür, dass die Session hybrid tragfähig ist. In der Praxis kann er punktuell eine Moderations- und Brückenfunktion übernehmen, wenn dies vorher abgestimmt ist oder situativ notwendig wird.
+Der Room Buddy ist nicht für den inhaltlichen Erfolg der Session verantwortlich. Diese Verantwortung liegt in der Rolle der Session Owner und den Teilnehmenden. Der Room Buddy sorgt dafür, dass die Session hybrid tragfähig ist. In der Praxis kann punktuell eine Moderations- und Brückenfunktion übernehmen werden, wenn dies vorher abgestimmt ist oder situativ notwendig wird.
 
 ---
 
@@ -93,18 +93,18 @@ Der Room Buddy ist nicht für den inhaltlichen Erfolg der Session verantwortlich
 
 ### Zweck der Rolle
 
-Der Session Owner verantwortet die inhaltliche Gestaltung und Leitung einer Session. Er sorgt dafür, dass Ziel, Ablauf, Beteiligung und Ergebnissicherung der Session klar sind und dass die Session auch im hybriden Setting sinnvoll funktioniert.
+In der Rolle als Session Owner verantwortet die Person die inhaltliche Gestaltung und Leitung einer Session. Sie sorgt dafür, dass Ziel, Ablauf, Beteiligung und Ergebnissicherung der Session klar sind und dass die Session auch im hybriden Setting sinnvoll funktioniert.
 
 ### Grundhaltung
 
-Der Session Owner versteht die Session als gemeinsamen Lernraum über mehrere Orte hinweg. Er plant nicht eine Präsenzsession mit digitalem Anhängsel, sondern ein Format, das für Teilnehmende vor Ort, online und aus Satelliten anschlussfähig ist. Er denkt Hybridität von Anfang an mit.
+Der Session Owner versteht die Session als gemeinsamen Lernraum, der über mehrere Orte hinweg funktioniert. Er plant nicht eine Präsenzsession mit digitalem Anhängsel, sondern ein Format, das für Teilnehmende vor Ort, Online und aus Satelliten anschlussfähig ist. Er denkt Hybridität von Anfang an mit. Diese Person kann sich bei der Umsetzung Unterstützung bei den Room Buddy Rollen holen.
 
 ### Kernaufgaben vor der Session
 
 - Ziel, Format und Ablauf der Session klären
 - prüfen, wie Beteiligung von Vor-Ort-, Online- und Satelliten-Teilnehmenden möglich ist
 - frühzeitig überlegen, welche Methoden im hybriden Setting tragfähig sind
-- verwendete Tools, notwendige Logins oder Vorbereitungen rechtzeitig kommunizieren
+- verwendete Tools, notwendige Logins oder Vorbereitungen rechtzeitig kommunizieren und allen Teilnehmenden Teilhabe ermöglichen
 - sich mit dem Room Buddy abstimmen:
   - Rollenverteilung
   - Umgang mit Wortmeldungen und Chat
@@ -114,22 +114,22 @@ Der Session Owner versteht die Session als gemeinsamen Lernraum über mehrere Or
 
 ### Kernaufgaben während der Session
 
-- die Session inhaltlich anleiten
+- die Session inhaltlich leiten
 - Ziel und Ablauf zu Beginn klar erläutern
 - alle Teilnahmesituationen aktiv mitdenken und ansprechen
 - Beteiligung nicht nur im Raum, sondern auch online und aus Satelliten ermöglichen
-- den Room Buddy aktiv einbeziehen
 - Methoden so einsetzen, dass sie keine Gruppe systematisch benachteiligen
 - Zwischenergebnisse, Kernpunkte oder nächste Schritte sichtbar machen
 - die Session klar abschließen und Ergebnisse sichern
+- den Room Buddy aktiv einbeziehen
 
 ### Besondere Verantwortung im hybriden Setting
 
-Der Session Owner trägt besondere Verantwortung dafür, dass Hybridität nicht erst im Moment der Durchführung improvisiert wird. Das bedeutet insbesondere:
+Als Session Owner trägt die Person die besondere Verantwortung dafür, dass Hybridität nicht erst im Moment der Durchführung improvisiert wird. Das bedeutet insbesondere:
 
 - keine Methoden verwenden, die nur vor Ort sinnvoll funktionieren, ohne eine gleichwertige Alternative mitzudenken
 - analoge Hilfsmittel wie Stellwände, Karten oder Raumarbeit nur einsetzen, wenn ihre Inhalte auch online nachvollziehbar sind
-- technische Sonderwünsche nicht erst unmittelbar vor der Session formulieren, sondern rechtzeitig bei Orga anmelden
+- technische Sonderwünsche nicht erst unmittelbar vor der Session formulieren, sondern rechtzeitig beim Orga-Team anmelden
 - im Zweifel einfache und robuste Formate bevorzugen
 
 ### Aufgaben nach der Session
@@ -141,7 +141,7 @@ Der Session Owner trägt besondere Verantwortung dafür, dass Hybridität nicht 
 
 ### Abgrenzung der Rolle
 
-Der Session Owner ist für Inhalt, Prozess und Zielerreichung der Session verantwortlich. Er ist nicht allein für alle technischen und hybriden Anschlussfragen zuständig. Dafür arbeitet er eng mit dem Room Buddy zusammen.
+Der Session Owner ist für Inhalt, Prozess und Zielerreichung der Session verantwortlich. Die Person ist nicht allein für alle technischen und hybriden Anschlussfragen zuständig. Dafür arbeitet sie eng mit dem Room Buddy zusammen.
 
 ---
 
@@ -149,13 +149,13 @@ Der Session Owner ist für Inhalt, Prozess und Zielerreichung der Session verant
 
 ### Zweck der Rolle
 
-Der Satelliten Owner sorgt dafür, dass ein dezentraler Satellit sinnvoll in die Gesamtveranstaltung eingebunden ist. Er verbindet die lokale Organisation am Satelliten mit der Logik der Gesamtveranstaltung und schafft die Voraussetzungen dafür, dass die Teilnehmenden am Satelliten nicht nur zuschauen, sondern aktiv und koordiniert an den Sessions teilnehmen können.
+In der Rolle als Satelliten Owner sorgt die Person dafür, dass ein dezentraler Satellit sinnvoll in die Gesamtveranstaltung eingebunden ist. Sie verbindet die lokale Organisation am Satelliten mit der Logik der Gesamtveranstaltung und schafft die Voraussetzungen dafür, dass die Teilnehmenden am Satelliten nicht nur zuschauen, sondern aktiv und koordiniert an den Sessions teilnehmen können.
 
 In kleineren Satelliten kann diese Rolle in Personalunion mit einem Satelliten Buddy oder Room Buddy wahrgenommen werden. In größeren Satelliten kann sie organisatorische und operative Aufgaben bündeln, die auf mehrere Personen verteilt werden sollten.
 
 ### Grundhaltung
 
-Der Satelliten Owner denkt den Satelliten nicht als unabhängige Parallelveranstaltung, sondern als Teil derselben Loscon. Er sorgt lokal dafür, dass die Veranstaltung am Satelliten anschlussfähig bleibt, dass Rollen geklärt sind und dass die Teilnehmenden Orientierung, Räume und Unterstützung erhalten.
+Der Satelliten Owner denkt den Satelliten nicht als unabhängige Parallelveranstaltung, sondern als Teil der Loscon-Gesamtveranstaltung. Diese Rolle sorgt lokal dafür, dass die Veranstaltung am Satelliten anschlussfähig bleibt, dass weitere Rollen geklärt sind und dass die Teilnehmenden Orientierung, Räume und Unterstützung erhalten.
 
 ### Aufgaben vor der Veranstaltung
 
@@ -170,6 +170,7 @@ Der Satelliten Owner denkt den Satelliten nicht als unabhängige Parallelveranst
 - bei Bedarf Sessionplan vor Ort sichtbar machen
 - Verfahren festlegen, wie sich Teilnehmende für Sessions eintragen oder auf Räume verteilen
 - sicherstellen, dass klar ist, wer am Satelliten für Technik, Betreuung und ggf. Raumwechsel ansprechbar ist
+- ggf. Session Owner am Satelliten-Standort unterstützen, dass eine hybride Teilhabe für alle Teilnehmenden möglich ist
 - an Austausch- und Infoterminen der Orga teilnehmen bzw. Informationen in den Satelliten tragen
 
 ### Aufgaben während der Veranstaltung
@@ -185,19 +186,19 @@ Der Satelliten Owner denkt den Satelliten nicht als unabhängige Parallelveranst
 
 ### Rolle in Sessions
 
-Wenn Teilnehmende eines Satelliten gemeinsam an einer Session teilnehmen, übernimmt der Satelliten Buddy in dieser Situation eine Stellvertreterfunktion für die Gruppe am Standort. Er achtet darauf, dass Anliegen aus dem lokalen Raum eingebracht werden, und unterstützt die Verbindung zwischen lokaler Gruppe und zentralem Sessiongeschehen.
+Wenn Teilnehmende eines Satelliten gemeinsam an einer Session teilnehmen, übernimmt der Satelliten Buddy in dieser Situation eine Stellvertretungsfunktion für die Gruppe am Standort. In der Rolle achtet die Person darauf, dass Anliegen aus dem lokalen Raum eingebracht werden, und unterstützt die Verbindung zwischen lokaler Gruppe und zentralem Sessiongeschehen.
 
 Damit ähnelt seine Rolle in der Session der Rolle eines Room Buddies, ergänzt um die lokale organisatorische Verantwortung des Satelliten.
 
 ### Besondere Verantwortung bei Satelliten-Sessions
 
-Wenn eine Session von einem Satelliten aus angeboten wird, hat der Sessiongeber am Satelliten grundsätzlich den gleichen Status wie ein Online-Sessiongeber. Damit die Session im hybriden Gesamtsetting funktioniert, braucht es jedoch vor Ort im zugeordneten Raum der Burg oder an einem anderen zentralen Knotenpunkt eine Person, die die Verbindung absichert. Diese Verbindung muss organisatorisch vorbereitet und nicht spontan hergestellt werden.
+Wenn eine Session von einem Satelliten aus angeboten wird, hat der Sessiongeber am Satelliten grundsätzlich den gleichen Status wie ein Online-Sessiongeber. Damit die Session im hybriden Gesamtsetting funktioniert, braucht es jedoch die Verbindung zum zugeordneten Raum in der Burg (da hier die zentrale Technik, Aufzeichnung etc. angebunden ist). Diese Verbindung muss organisatorisch vorbereitet und kann nicht spontan hergestellt werden.
 
 ### Aufgaben nach der Veranstaltung bzw. nach Sessionblöcken
 
-- Erfahrungen und Probleme aus dem Satelliten zurückmelden
+- Erfahrungen und Probleme aus dem Satelliten auffangen und ggf. zurückmelden
 - Hinweise für Verbesserungen dokumentieren
-- ggf. lokale Notizen, Takeaways oder Besonderheiten an die zentrale Doku weitergeben
+- ggf. lokale Notizen, Take-aways oder Besonderheiten an die zentrale Doku weitergeben
 
 ### Abgrenzung der Rolle
 
