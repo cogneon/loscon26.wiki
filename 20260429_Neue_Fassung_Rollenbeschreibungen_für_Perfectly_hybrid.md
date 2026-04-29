@@ -38,7 +38,7 @@ Als **Session Owner** bist Du für Inhalt, Ablauf und Moderation Deiner Session 
 
 In den hybriden Räumen stehen PCs bereit, die dauerhaft in die jeweilige Videokonferenz des Raums eingewählt sind. Daran sind Hybrid Meeting Kits mit Kamera, Freisprecheinrichtung und Funkmikrofonen angeschlossen.
 
-Alle Sessions werden aufgezeichnet und hinterher auf YouTube als Dokumentation veröffentlicht. Wenn ihr das nicht wollt, könnt ihr das beim Call for Participation angeben (opt-out)
+Alle Sessions werden aufgezeichnet und hinterher auf YouTube als Dokumentation veröffentlicht. Wenn Du das nicht willst, kannst Du das beim Call for Participation angeben (opt-out)
 
 Wenn Du zusätzlich zur Raumkamera selbst größer im Bild erscheinen möchtest, kannst Du dafür die Webcam Deines eigenen Geräts nutzen. Achte dann bitte darauf, dass auf diesem Gerät Mikrofon und Lautsprecher ausgeschaltet sind.
 
