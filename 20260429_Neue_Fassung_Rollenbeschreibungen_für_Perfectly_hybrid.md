@@ -87,9 +87,9 @@ Du musst die Session nicht moderieren und bist nicht für die inhaltliche Dokume
 
 ---
 
-# Satelliten Room Buddy
+# Satelliten Buddy
 
-Als **Satelliten Room Buddy** unterstützt Du die Teilnehmenden an einem Satellitenstandort. Du sorgst dafür, dass die Gruppe vor Ort im Satelliten gut an der LOSCON teilnehmen kann und dass Beiträge, Fragen und Erfahrungen aus dem Satelliten in die Gesamtveranstaltung zurückfließen können.
+Als **Satelliten Buddy** unterstützt Du die Teilnehmenden an einem Satellitenstandort. Du sorgst dafür, dass die Gruppe vor Ort im Satelliten gut an der LOSCON teilnehmen kann und dass Beiträge, Fragen und Erfahrungen aus dem Satelliten in die Gesamtveranstaltung zurückfließen können.
 
 ## Deine wichtigsten Aufgaben
 
