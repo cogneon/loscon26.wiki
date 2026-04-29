@@ -31,8 +31,7 @@ Als **Session Owner** bist Du für Inhalt, Ablauf und Moderation Deiner Session 
 - Nutze, wenn passend, ein gemeinsames Pad, Whiteboard oder anderes Dokumentationstool.
 ### Nach der Session
 
-- Stelle sicher, dass verwendete Dokumente, Links oder Ergebnisse für die Dokumentation verfügbar sind.
-- Denkt bitte an die Dokumentation eurer Session. Verwendete Dokumente oder Links zu Dokumentationen (z.B. Pad, Whiteboard) könnt ihr in Programm-System Pretalx bei eurem Programmpunkt in der Beschreibung oder als Anhang hinterlegen.
+- Stelle sicher, dass verwendete Dokumente, Links oder Ergebnisse für die Dokumentation verfügbar sind. Verwendete Dokumente oder Links zu Dokumentationen (z.B. Pad, Whiteboard) könnt ihr in Programm-System Pretalx bei eurem Programmpunkt in der Beschreibung oder als Anhang hinterlegen.
 - Gib relevante Hinweise, offene Punkte oder Besonderheiten an das Orga-Team weiter, wenn daraus Handlungsbedarf entstehen könnte.
 
 ## Technische Hinweise
