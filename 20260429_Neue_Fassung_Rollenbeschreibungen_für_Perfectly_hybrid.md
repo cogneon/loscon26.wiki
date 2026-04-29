@@ -15,7 +15,7 @@ Als **Session Owner** bist Du für Inhalt, Ablauf und Moderation Deiner Session 
 
 - Sei bitte ca. **10 Minuten vor Sessionbeginn** im Raum oder in der Videokonferenz, damit genug Zeit zum Einrichten bleibt.
 - Wenn Du vor Ort bist, bring bitte Dein **eigenes Endgerät** mit, z.B. Laptop oder Tablet.
-- Im Raum Ort befinden sich PCs, die dauerhaft in die Videokonferenz des Raums eingewählt sind. An den PCs sind Hybrid Meeting Kits angeschlossen mit Webcam, Freisprecheinrichtung und zwei Funkmikrofone (wahlweise zum Anklipsen, als Handmikrofon oder im Schaumstoffwürfel zum Werfen).
+- Im Raum vor Ort befinden sich PCs, die dauerhaft in die Videokonferenz des Raums eingewählt sind. An den PCs sind Hybrid Meeting Kits angeschlossen mit Webcam, Freisprecheinrichtung und zwei Funkmikrofone (wahlweise zum Anklipsen, als Handmikrofon oder im Schaumstoffwürfel zum Werfen).
 - Wähle Dich mit Deinem eigenen Gerät in die Videokonferenz ein, wenn Du Präsentationen, Whiteboards, Pads oder andere Inhalte teilen möchtest.
 - Wichtig: Wenn Du im Raum bist, tritt der Videokonferenz auf Deinem eigenen Gerät **ohne Audio** bei, damit keine Rückkopplungen entstehen.
 - Der **Room Buddy** unterstützt Dich bei Fragen zur Technik im Raum.
