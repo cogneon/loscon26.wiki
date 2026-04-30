@@ -19,6 +19,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Status AI Crowdsourcing: 19/100 -> Infoseite anlegen (Simon)
 - Satelliten-Termin: erst 1(+1) Anmeldungen (Oli direkt + Claudia), was ist mit den anderen?
 - Kurze Demo neue Lightning Talk Lampe
+- [IndieWebCamp](https://indieweb.org/) (organisiert Joschi) am 27.-28.6. (WoE), werde "Summerschool/Coworking Do+Fr in der Akademie anbieten
 - Status [Next Actions](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen%20label%3ANextAction)
 
 ## 24.04.
