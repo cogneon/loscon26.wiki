@@ -17,6 +17,8 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Status Anmeldungen: 93 (71/22)
 - Status Programm (CfP): LT: 10/10, V: 8/4, W: 10/4, P: 0/4
 - Status AI Crowdsourcing: 19/100 -> Infoseite anlegen (Simon)
+- Satelliten-Termin: erst 1(+1) Anmeldungen (Oli direkt + Claudia), was ist mit den anderen?
+- Kurze Demo neue Lightning Talk Lampe
 - Status [Next Actions](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen%20label%3ANextAction)
 
 ## 24.04.
