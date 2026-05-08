@@ -13,6 +13,14 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
+## 08.05. (10:00-10:25)
+- Status Anmeldungen: 99 (76/23)
+- Status Programm (CfP): LT: 11/10, V: 10/4, W: 9/4, P: 2/4
+- Status AI Crowdsourcing: 23/100 -> Infoseite anlegen (Simon)
+- Kurzer Bericht aus Satelliten Infosession
+- Durchsprache Moderation? (wenn Marina und Harald da)
+- Status [Next Actions](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen%20label%3ANextAction)
+
 ## 30.04.
 - Status Anmeldungen: 93 (71/22)
 - Status Programm (CfP): LT: 10/10, V: 8/4, W: 10/4, P: 0/4
