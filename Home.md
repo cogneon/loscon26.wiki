@@ -16,7 +16,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 ## 08.05. (10:00-10:25)
 - Status Anmeldungen: 99 (76/23)
 - Status Programm (CfP): LT: 11/10, V: 10/4, W: 9/4, P: 2/4
-- Status AI Crowdsourcing: 23/100 -> Infoseite anlegen (Simon)
+- Status AI Crowdsourcing: 24/100 -> Infoseite anlegen (Simon)
 - Kurzer Bericht aus Satelliten Infosession
 - Durchsprache Moderation? (wenn Marina und Harald da)
 - Status [Next Actions](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen%20label%3ANextAction)
