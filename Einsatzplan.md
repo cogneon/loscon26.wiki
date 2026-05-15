@@ -15,7 +15,7 @@ Wir treffen uns optional um 11:30h in der Akademie zum Mittagessen und fahren da
 | Harald | vor Ort | | | | | | |
 | Heidi | vor Ort | ✅ | ✅ | ✅ | ✅ | ✅ | Tag 0 ab 11:00 in der Akademie |
 | Marcel | vor Ort | | | | | | |
-| Marina | vor Ort | | | | | | |
+| Marina | vor Ort | ✅ | ✅ | ✅ | ❌ | ❌ | Tag 0 ab 15:00 in der Burg|
 | Nicole | Online | | | | | | |
 | Roland | vor Ort |❌ |✅ |✅ |❌ |❌ | |
 | Sabrina | Online |❌|✅|✅|❌| ❌ | |
