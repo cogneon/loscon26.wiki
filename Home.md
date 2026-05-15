@@ -18,7 +18,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Status [Programm](https://pretalx.com/loscon26/schedule/) am 11.05. veröffentlicht
 - Status AI Crowdsourcing: 24/100 -> Infoseite anlegen (Simon)
 - Moderationen
-   - Aktivierung: Text von Pad (Moderation: Felix, Ellen)
+   - Aktivierung: Text von Pad (Moderation: Felix, Ellen, Heidi)
 - Status [Next Actions](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen%20label%3ANextAction)
 
 ## 08.05. (10:00-10:25)
