@@ -24,6 +24,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
    - Abschluss: Marina muss 13h gehen? + Team Aktivierung (s.o.)
    - Flamme: Silvia S
 - Status [Next Actions](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen%20label%3ANextAction)
+- [ ] ToDo Simon: klären wo wir das Sketchnoting unterbringen (Glaswände, Stellwände, Kapa-Platten?) -> Bei Ortsbegehung, noch festzulegen, was genau der Inhalt
 
 ## 08.05. (10:00-10:25)
 - Status Anmeldungen: 99 (77/22)
