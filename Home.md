@@ -19,6 +19,9 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Status AI Crowdsourcing: 24/100 -> Infoseite anlegen (Simon)
 - Moderationen
    - Aktivierung: Text von Pad (Moderation: Felix, Ellen, Heidi)
+   - Makeathon: ... (Moderation: wer aus dem Makeathon-Team? , Joshi?) -> noch offen (vor Ort und Online)
+   - Promptables: (Moderation: Roland, Susann, Paul?) -> 16, über Mail Montag vor Vorab-Webkonferen per Formular abfragen
+   - Abschluss: Marina muss 13h gehen? + Team Aktivierung (s.o.)
 - Status [Next Actions](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen%20label%3ANextAction)
 
 ## 08.05. (10:00-10:25)
