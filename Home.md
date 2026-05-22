@@ -18,6 +18,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Status [Programm](https://pretalx.com/loscon26/schedule/) -> alle 4 Podcastslots sind vergeben (Berlin und EnBW sind dazu gekommen)
 - Status AI Crowdsourcing: 24/100 -> [Infoseite](https://loscon.lernos.org/de/ai-crowdsourcing/) ist anlegt
 - Status [Next Actions](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen%20label%3ANextAction)
+- Prozess Session Pitch?
 
 ## 15.05.
 - Status Anmeldungen: 106 (84/22)
