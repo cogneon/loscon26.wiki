@@ -13,6 +13,12 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
+## 22.05.
+- Status Anmeldungen: 116 (91/25) (Vergleich 2025: 158)
+- Status [Programm](https://pretalx.com/loscon26/schedule/) -> alle 4 Podcastslots sind vergeben (Berlin und EnBW sind dazu gekommen)
+- Status AI Crowdsourcing: 24/100 -> [Infoseite](https://loscon.lernos.org/de/ai-crowdsourcing/) ist anlegt
+- Status [Next Actions](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen%20label%3ANextAction)
+
 ## 15.05.
 - Status Anmeldungen: 106 (84/22)
 - Status [Programm](https://pretalx.com/loscon26/schedule/) am 11.05. veröffentlicht
