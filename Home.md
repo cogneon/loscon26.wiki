@@ -16,6 +16,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 ## 29.05.
 - Moderation Makeathon festlegen
 - Prozess Sessionpitch festlegen
+- Neue Funktion: Feedback je Session (Moderation und Room Buddy sollten darauf hinweisen)
 
 ## 22.05.
 - Status Anmeldungen: 116 (91/25) (Vergleich 2025: 158)
