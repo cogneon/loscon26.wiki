@@ -19,6 +19,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Neue Funktion: Feedback je Session (Moderation und Room Buddy sollten darauf hinweisen)
 - Status Room Buddys (ist mir bisher etwas "durchgerutscht"): Thomas(?), Florin (über Christian)
 - Setup Promptables, Idee: in großen Breakout-Raum legen, bessere Atmo, als im großen Saal und wir belegen den nicht komplett
+- KEIN Orga-Call am 05.06. (Ferien)
 
 ## 22.05.
 - Status Anmeldungen: 116 (91/25) (Vergleich 2025: 158)
