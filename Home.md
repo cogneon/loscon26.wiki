@@ -18,7 +18,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Status AI Crowdsourcing: 26/100 -> läuft noch bis 31.5.
 - Status Satelliten: Gutscheine eingelöst (Orga/Tln) bei Berlin (1/0), Mallorca (0/0), Würzburg (1/0), Wien (0/0)
 - Status [Issues](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen) -> was sind die wichtigsten offenen Punkte für die nächsten 2 Wochen?
-- KEIN Orga-Call am 05.06. (Ferien)
+- **KEIN** Orga-Call am 05.06. (Ferien)
 
 ## 22.05.
 - Status Anmeldungen: 116 (91/25) (Vergleich 2025: 158)
