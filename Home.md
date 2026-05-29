@@ -14,7 +14,7 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
 ## 29.05.
-- Falls jemand heute im Anschluss an den Orga-Call noch Zeit hat, ich würde da gerne einen Podcast (mit Video) mit Walkthrough durch die wichtigsten Punkte der loscon machen)
+- Falls jemand heute im Anschluss an den Orga-Call noch Zeit hat, ich würde da gerne einen Podcast (mit Video) mit Walkthrough durch die wichtigsten Punkte der loscon machen) (Simon, Thomas, Nicole)
    - Was ist die loscon, Einbettung in Nürnberg Digital Festival
    - Thema dieses Jahr
    - Programm
