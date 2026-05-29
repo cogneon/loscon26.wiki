@@ -17,7 +17,6 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Status Anmeldungen: 121 (96/25) (Vergleich 2025: 158)
 - Status AI Crowdsourcing: 26/100 -> läuft noch bis 31.5.
 - Status Satelliten: Gutscheine eingelöst (Orga/Tln) bei Berlin (1/0), Mallorca (0/0), Würzburg (1/0), Wien (0/0)
-
 - Moderation Makeathon festlegen
 - Prozess Sessionpitch festlegen
 - Neue Funktion: Feedback je Session (Moderation und Room Buddy sollten darauf hinweisen)
