@@ -17,12 +17,6 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Status Anmeldungen: 121 (96/25) (Vergleich 2025: 158)
 - Status AI Crowdsourcing: 26/100 -> läuft noch bis 31.5.
 - Status Satelliten: Gutscheine eingelöst (Orga/Tln) bei Berlin (1/0), Mallorca (0/0), Würzburg (1/0), Wien (0/0)
-- Moderation Makeathon festlegen
-- Prozess Sessionpitch festlegen
-- Neue Funktion: Feedback je Session (Moderation und Room Buddy sollten darauf hinweisen)
-- Status Room Buddys (ist mir bisher etwas "durchgerutscht"): Thomas(?), Florin (über Christian)
-- Setup Promptables, Idee: in großen Breakout-Raum legen, bessere Atmo, als im großen Saal und wir belegen den nicht komplett
-- Ortsbegehung Burg am 8.6. (13h), gibt es noch Klärungsbedarfe?
 - Status [Issues](https://github.com/cogneon/loscon26/issues?q=is%3Aissue%20state%3Aopen) -> was sind die wichtigsten offenen Punkte für die nächsten 2 Wochen?
 - KEIN Orga-Call am 05.06. (Ferien)
 
