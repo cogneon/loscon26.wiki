@@ -15,6 +15,13 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 
 ## 29.05.
 - Falls jemand heute im Anschluss an den Orga-Call noch Zeit hat, ich würde da gerne einen Podcast (mit Video) mit Walkthrough durch die wichtigsten Punkte der loscon machen)
+   - Was ist die loscon, Einbettung in Nürnberg Digital Festival
+   - Thema dieses Jahr
+   - Programm
+   - Makeathon
+   - Abendprogramm/Spiel
+   - Nürnberg/Satelliten/Online (hybrid)
+   - Vorab-Webkonferenz
 - Status Anmeldungen: 121 (96/25) (Vergleich 2025: 158)
 - Status AI Crowdsourcing: 26/100 -> läuft noch bis 31.5.
 - Status Satelliten: Gutscheine eingelöst (Orga/Tln) bei Berlin (1/0), Mallorca (0/0), Würzburg (1/0), Wien (0/0)
