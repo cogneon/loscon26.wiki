@@ -13,7 +13,7 @@ Aufbau
 | 13:35 | | Impuls 2 | Ragnar | | |
 | 14:00 | | Pause | | | |
 | 14:15 | | Aktivierung | | tbd. | |
-| 14:35 | | Makeathon | | | |
+| 14:35 | | Makeathon |Joschi (Coder Dojo), Marina, Ellen, Heidi, Nicole, Doris | | |Anmoderation 14:35 – 14:55,Basteln 14:55 – 16:15,Reflexion 16:15 – 16:30|
 | 16:30 | | Pause | | | |
 | 17:00 | | Lightning Talks | Simon | | |
 | 17:55 | | Abmoderation | Marina, Harald | | |
