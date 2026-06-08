@@ -8,15 +8,15 @@ Aufbau
 | 08:00 | | Orga-Team trifft sich an der Burg | | | |
 | 09:00 | | Coworking | | | |
 | 11:45 | | Mittagessen | | | Voranmeldung notwendig |
-| 13:00 | | Anmoderation | | Marina, Harald | |
-| 13:15 | | Impuls 1 | | Simon | |
+| 13:00 | | Anmoderation | Marina, Harald | | |
+| 13:15 | | Impuls 1 | Simon | | |
 | 13:35 | | Impuls 2 (tbd) | | | |
 | 14:00 | | Pause | | | |
 | 14:15 | | Aktivierung? | | tbd. | |
 | 14:30 | | Makeathon | | tbd. | |
 | 16:30 | | Pause | | | |
-| 17:00 | | Lightning Talks | | Simon | |
-| 17:55 | | Abmoderation | | Marina, Harald | |
+| 17:00 | | Lightning Talks | Simon | | |
+| 17:55 | | Abmoderation | Marina, Harald | | |
 | 18:00 | | Abendessen | | | |
 | 19:00 | | Self-Organized Sessions | | | Max. 3 Runden je 45 Minuten in den 4 Breakout-Räumen |
 | 20:00 | | Spiel? | | | |
