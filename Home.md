@@ -36,9 +36,9 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
    - CTA Bewertung Use Cases (Aktuell N=27)
 - Vorab-Webkonferenz - wer übernimmt welchen Teil?
    - Vorbereitung (Simon)
-   - Programm (NN)
-   - Veranstaltungsort (NN)
-   - Perfectly Hybrid (NN)
+   - Programm (Marcel?)
+   - Veranstaltungsort (Ellen)
+   - Perfectly Hybrid (Doris)
 - [ ] Folienfolder teilen (Simon)
 - [ ] Nicole in Team auf Pretalx, Seatable einladen (Simon)
 
