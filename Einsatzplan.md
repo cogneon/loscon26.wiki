@@ -4,9 +4,7 @@ Wir treffen uns optional um 11:30h in der Akademie zum Mittagessen und fahren da
 
 | Name | Wo? | Tag 0 | Tag 1 | Tag 2 | Abbau | Abendessen | Bemerkung |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Anke | | | | | | | |
 | Benedikt | vor Ort | ✅ | ✅ | ✅ | ✅ | ❌ | |
-| Brigitte | | | | | | | |
 | Christian | vor Ort | ❌ | ✅ | ✅ | ❌ | ❌ | | |
 | Doris | Online | ❌ | ✅ | ✅ | ❌ | ❌ | |
 | Ellen | vor Ort|✅ |✅ | ✅|❌ |❌ |Tag 0 ab 13 - 14 Uhr in der Burg |
