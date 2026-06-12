@@ -21,6 +21,12 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Check [An-/Abwesenheiten](https://github.com/cogneon/loscon26/wiki/Einsatzplan)
 - Ablauf/Anforderungen Sessionpitch
 - Ablauf/Anforderungen Promptables
+   - Wir spielen über Web
+   - Jeder spielt an seinem Rechner
+   - Konto (Web) anlegen, eigenen Promptable mitbringen
+   - Info in Abmoderation LTs
+   - Ablauf: Zentrales Pad
+   - Für Finale Teams mit OBS-Raum für Screenshare und Videobilder per NDI in OBS teilen
 - Inhalte Infomail am Montag
    - CTA Einladung Vorab-Webkonferenz
    - CTA Vorstellungsrunde
