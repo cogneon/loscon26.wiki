@@ -13,6 +13,21 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
+## 12.06.
+- Status Anmeldungen: 137 (107/30) (Vergleich 2025: 158 (92/63))
+- Info nuedigital: zum [offen Netzwerken](https://nuernberg.digital/de/events/2026/nuernberg-digital-festival-2026-opening-networking) können alle kommen
+- Erfahrungen SAP Learning & Adoption Forum; KI-basierte Dokumentation
+- Check [An-/Abwesenheiten](https://github.com/cogneon/loscon26/wiki/Einsatzplan)
+- Ablauf/Anforderungen Sessionpitch
+- Ablauf/Anforderungen Promptables
+- Inhalte Infomail am Montag
+   - Einladung Vorab-Webkonferenz
+   - CTA Vorstellungsrunde
+   - Hinweis Infoseite und Chatbot
+   - CTA Promptables?
+   - Hinweis Satelliten
+   - CTA Bewertung Use Cases (Aktuell N=27)
+
 ## 29.05.
 - Falls jemand heute im Anschluss an den Orga-Call noch Zeit hat, ich würde da gerne einen Podcast (mit Video) mit Walkthrough durch die wichtigsten Punkte der loscon machen) (Simon, Thomas, Nicole)
    - Was ist die loscon, Einbettung in Nürnberg Digital Festival
