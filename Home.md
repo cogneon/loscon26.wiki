@@ -15,6 +15,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 
 ## 12.06.
 - Status Anmeldungen: 137 (107/30) (Vergleich 2025: 158 (92/63))
+- T-Shirts angekommen?
 - Info nuedigital: zum [offen Netzwerken](https://nuernberg.digital/de/events/2026/nuernberg-digital-festival-2026-opening-networking) können alle kommen
 - Erfahrungen SAP Learning & Adoption Forum; KI-basierte Dokumentation
 - Check [An-/Abwesenheiten](https://github.com/cogneon/loscon26/wiki/Einsatzplan)
