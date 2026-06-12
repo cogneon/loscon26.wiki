@@ -34,6 +34,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
    - Veranstaltungsort (NN)
    - Perfectly Hybrid (NN)
 - [ ] Folienfolder teilen (Simon)
+- [ ] Nicole in Team auf Pretalx, Seatable einladen (Simon)
 
 ## 29.05.
 - Falls jemand heute im Anschluss an den Orga-Call noch Zeit hat, ich würde da gerne einen Podcast (mit Video) mit Walkthrough durch die wichtigsten Punkte der loscon machen) (Simon, Thomas, Nicole)
