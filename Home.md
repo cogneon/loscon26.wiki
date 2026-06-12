@@ -40,7 +40,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
    - Veranstaltungsort (Ellen)
    - Perfectly Hybrid (Doris)
 - [ ] Folienfolder teilen (Simon)
-- [ ] Nicole in Team auf Pretalx einladen (Simon)
+- [X] Nicole in Team auf Pretalx einladen (Simon)
 - [ ] Nicole auf Seatable einladen (Simon)
 
 ## 29.05.
