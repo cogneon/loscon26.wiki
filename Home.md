@@ -21,12 +21,17 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Ablauf/Anforderungen Sessionpitch
 - Ablauf/Anforderungen Promptables
 - Inhalte Infomail am Montag
-   - Einladung Vorab-Webkonferenz
+   - CTA Einladung Vorab-Webkonferenz
    - CTA Vorstellungsrunde
    - Hinweis Infoseite und Chatbot
    - CTA Promptables?
    - Hinweis Satelliten
    - CTA Bewertung Use Cases (Aktuell N=27)
+- Vorab-Webkonferenz - wer übernimmt welchen Teil?
+   - Vorbereitung (Simon)
+   - Programm (NN)
+   - Veranstaltungsort (NN)
+   - Perfectly Hybrid (NN)
 
 ## 29.05.
 - Falls jemand heute im Anschluss an den Orga-Call noch Zeit hat, ich würde da gerne einen Podcast (mit Video) mit Walkthrough durch die wichtigsten Punkte der loscon machen) (Simon, Thomas, Nicole)
