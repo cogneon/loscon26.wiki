@@ -9,7 +9,7 @@
 # Orga-Calls 
 Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams statt ([ICS-Datei](https://cloud.cogneon.de/s/rQ75HixTab8doay) mit Einwahldaten):
 
-## 11.07. (Retro)
+## 10.07. (Retro)
 
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
