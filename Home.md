@@ -17,7 +17,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Status Anmeldungen: 150 (117/33) (Vergleich 2025: 158 (92/63))
 - Status Promptables: 4 (8 min?)
 - Haben sich alle, die Montag Mittag in der Akademie essen wollen, [eingetragen](https://cloud.cogneon.de/apps/forms/s/EXFJEKp68LxGyX468mz9cKJK)? (aktuell: Thomas, Simon, Benedikt, Silvia)
-- Findet Wiener Satellit statt?
+- Findet Wiener Satellit statt? -> offen
 - [Ablaufplan](https://github.com/cogneon/loscon26/wiki/Ablaufplan-loscon26) einmal durchgehen
 - Ablauf gemeinsamer Abschluss Tag 2 (im Moderationstermin gestern kamenn noch Fragen auf)
 
