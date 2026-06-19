@@ -13,6 +13,12 @@ Die Orga-Calls findet ab dem 29.02. wöchentlich von 10:00-11:00 per MS Teams st
 
 Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Seite [loscon26 Lessons Learned](https://github.com/cogneon/loscon26/wiki/loscon26-Lessons-Learned) eintragen.
 
+## 19.06. - Last Call
+- Status Anmeldungen: 150 (117/33) (Vergleich 2025: 158 (92/63))
+- Status Promptables: 4 (8 min?)
+- Haben sich alle, die Montag Mittag in der Akademie essen wollen, [eingetragen](https://cloud.cogneon.de/apps/forms/s/EXFJEKp68LxGyX468mz9cKJK)? (aktuell: Thomas, Simon, Benedikt, Silvia)
+- Ablauf gemeinsamer Abschluss Tag 2 (im Moderationstermin gestern kamenn noch Fragen auf)
+
 ## 12.06.
 - Status Anmeldungen: 137 (107/30) (Vergleich 2025: 158 (92/63))
 - T-Shirts angekommen?
@@ -39,9 +45,9 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
    - Programm (Marcel?)
    - Veranstaltungsort (Ellen)
    - Perfectly Hybrid (Doris)
-- [ ] Folienfolder teilen (Simon)
+- [X] Folienfolder teilen (Simon)
 - [X] Nicole in Team auf Pretalx einladen (Simon)
-- [ ] Nicole auf Seatable einladen (Simon)
+- [X] Nicole auf Seatable einladen (Simon)
 
 ## 29.05.
 - Falls jemand heute im Anschluss an den Orga-Call noch Zeit hat, ich würde da gerne einen Podcast (mit Video) mit Walkthrough durch die wichtigsten Punkte der loscon machen) (Simon, Thomas, Nicole)
