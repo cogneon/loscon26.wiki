@@ -20,7 +20,7 @@ Wenn Euch im Lauf der Orga schon was auffällt, könnt ihr das direkt in die Sei
 - Findet Wiener Satellit statt? -> offen
 - [Ablaufplan](https://github.com/cogneon/loscon26/wiki/Ablaufplan-loscon26) einmal durchgehen
 - Ablauf gemeinsamer Abschluss Tag 2 (im Moderationstermin gestern kamenn noch Fragen auf)
-- loscon Pat:innen: grüne Diamanten (Pat:innen), rote Diamanten (Leute, die Pat:in suchen); Simon bringt grüne mit, Heidi rote -> in Infomail am Montag, Hinweis am Einass
+- loscon Pat:innen: grüne Diamanten (Pat:innen), rote Diamanten (Leute, die Pat:in suchen); Simon bringt grüne mit, Heidi nicht-grüne -> in Infomail am Montag, Hinweis am Einass
 
 ## 12.06.
 - Status Anmeldungen: 137 (107/30) (Vergleich 2025: 158 (92/63))
