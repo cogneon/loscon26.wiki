@@ -13,7 +13,7 @@ Aufbau
 | 13:15 | | Impuls 1 | Simon | | |
 | 13:35 | | Impuls 2 | Ragnar | | Ragnar ist remote |
 | 14:00 | | Pause | | | |
-| 14:15 | | Aktivierung | Felix, Ellen, Heidi, Marina | | |
+| 14:15 | | Aktivierung | Felix, Ellen, Heidi, Marina | | Rechner von Felix? |
 | 14:35 | | Makeathon | Marina, Joschi (Coder Dojo), Ellen, Heidi, Nicole, Doris, Thomas, Simon, Harald | |Anmoderation 14:35 – 14:55,Basteln 14:55 – 16:15,Reflexion 16:15 – 16:30|Anmoderation 14:35 – 14:55,Basteln 14:55 – 16:15,Reflexion 16:15 – 16:30|
 | 16:30 | | Pause | | | |
 | 16:55 | | Gruppenbild | Rainer | | |
