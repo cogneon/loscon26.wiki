@@ -35,7 +35,8 @@ Aufbau
 | 11:45 | | Mittagspause | | | |
 | 13:15 | 14:00 | Sessionrunde 3 | | | |
 | 14:15 | 15:00 | Sessionrunde 4 | | | |
-| 15:15 | | Gemeinsamer Abschluss | | Marina, Harald, Felix, tbd. | |
+| 15:15 | | Gemeinsamer Abschluss | | Marina, Harald, Felix, tbd. | Nachfoger Moderation Harald bestimmen, Fackelträger:in bestimmen |
+| 16:00 | | Outro Video | Simon | | |
 | 16:00 | | Ende Tag 2 | | | |
 | 16:00 | 18:00 | Abbau | | Abbau-Team ;-) | |
 | 18:00 | | Abendessen Orga-Team | | | Für alle, die noch da bleiben, im Burgwächter oder Hexenhäusle |
