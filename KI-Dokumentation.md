@@ -94,3 +94,90 @@ n_onsite / n_online | int | Hybrid-Kontext
 
 <blockquote style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><p>Ohne diese Live-Daten lässt sich am Ende nur sagen,<span class="Apple-converted-space"> </span><em>wie gut die Texte waren</em><span class="Apple-converted-space"> </span>— nicht, ob Live-Doku realistisch<span class="Apple-converted-space"> </span><strong>skalierbar</strong><span class="Apple-converted-space"> </span>ist. Genau das ist FF1/FF3.</p></blockquote>
 
+
+#### 6.3 Anchor-Session: blinder A/B/C-Vergleich
+
+Für 1–3 stark besuchte Sessions werden die **drei anonymisierten Zusammenfassungen** (zufällige Reihenfolge, als „System X/Y/Z", Entblindung erst danach) nebeneinander vorgelegt. Pro Person je System dieselben 6 Items (7-stufig) — das ist die saubere **Within-Subjects-Vergleichsdatenbasis**:
+
+- **Q1** gibt die wichtigsten Inhalte korrekt wieder *(Faktentreue)*
+- **Q2** enthält alle wesentlichen Punkte *(Vollständigkeit)*
+- **Q3** enthält nichts Überflüssiges *(Prägnanz)*
+- **Q4** ist klar und verständlich *(Kohärenz)*
+- **Q5** hat einen logischen Aufbau *(Struktur)*
+- **Q6** trifft Atmosphäre/„Geist" der Session *(kontextuelle Angemessenheit)*
+
+Danach: **Ranking** der drei Versionen (1–3) nach Gesamtqualität + 1 Item „Unterschiede waren für mich klar erkennbar".
+
+#### 6.4 Lean Post-Event-Fragebogen (Core) — ~5–7 Min., für alle TN
+
+Bewusst kurz (Rücklauf!). Reihenfolge der A/B/C-Bewertung randomisieren.
+
+**A · Kontext (3):** Teilnahmeform; Rolle (TN/Vortragende/Workshop/Orga); Anzahl besuchter Sessions; *anonymer Code (s. o.)*.
+
+**B · Anchor-Vergleich (s. B.6.3):** die 6 Items × 3 Systeme + Ranking *(nur wer die Anchor-Session besucht hat)*.
+
+**C · Nützlichkeit & Akzeptanz — UTAUT2/TAM (5):**
+- Die KI-Doku hilft mir, Inhalte nachzuvollziehen/zu erinnern. *(PE)*
+- Sie erschließt mir Sessions, an denen ich nicht teilgenommen habe. *(PE)*
+- Sie zu finden und zu nutzen war einfach. *(EE)*
+- Ich würde KI-Doku bei künftigen Events nutzen wollen. *(BI)*
+- Ich würde sie meiner Organisation empfehlen. *(BI)*
+
+**D · Vertrauen & Datenschutz (4):**
+- Ich halte die Inhalte für faktisch verlässlich. *(Trust-Genauigkeit)*
+- Ich würde sie ohne vollständige Gegenprüfung verwenden. *(Trust-Handlung)*
+- Mir ist wichtig, dass Beiträge nicht an externe Cloud-Server gehen. *(Datenschutzpräferenz)*
+- Ich akzeptiere etwas geringere Qualität zugunsten einer lokalen, datenschutzfreundlichen Lösung. *(Trade-off)*
+
+**E · Cloud vs. lokal — entblindet (2):** nachdem offengelegt wurde, welches System Cloud bzw. lokal war:
+- Im Alltag würde ich das Cloud-System bevorzugen, auch mit Datenschutzrisiko.
+- Eine lokale Lösung auf Consumer-Hardware wäre für meine Zwecke ausreichend.
+
+**F · Hybridität (2):** Ich fühlte mich unabhängig von meiner Teilnahmeform gut eingebunden. / Online- und Vor-Ort-TN hatten vergleichbare Beteiligung.
+
+**G · Partizipation (2 — Alleinstellung):**
+- Die KI-Doku hat mich entlastet / mir Beteiligung an der Dokumentation genommen *(bipolar/2 Items)*.
+- Selbst zu dokumentieren gehört für mich zum Format einer Unkonferenz.
+
+**H · Gesamt (3):** Gesamtzufriedenheit (1–7); Weiterempfehlung/NPS (0–10); 1 Freitext „Was sollte verbessert werden?".
+
+→ Kern ≈ 25–30 Items inkl. Anchor-Block — deutlich schlanker als der 54-Item-Entwurf, ohne die zentralen Konstrukte zu verlieren.
+
+#### 6.5 Session-Owner-Kurzbogen (pro eigener Session)
+
+- Meine Session ist inhaltlich korrekt wiedergegeben. / Die wichtigsten Punkte sind enthalten. / Keine problematischen Fehlinterpretationen. (1–7)
+- Wie viel redaktionelle Nacharbeit war nötig? (Minuten)
+- Welche **3 Punkte fehlen**? / Welche **3 Punkte sind falsch**? (Freitext)
+- Welche Version (X/Y/Z) ist aus deiner Sicht die beste und warum?
+
+#### 6.6 Hybrid-Buddy-Beobachtungsbogen (pro Session, ~30 Sek.)
+
+- Tonqualität: ☐ gut ☐ mittel ☐ schlecht
+- Beteiligung Online vs. Vor-Ort: ☐ ausgewogen ☐ Vor-Ort dominiert ☐ Online dominiert
+- Technikstörungen: ☐ keine ☐ leicht ☐ erheblich (kurz: welche)
+- Anzahl online / vor Ort (Schätzung)
+- War die Session „dokumentationsgeeignet"? ☐ ja ☐ eingeschränkt ☐ nein
+
+Diese Felder fließen direkt als Kontextvariablen ins Logging (B.6.2) und in FF5.
+
+### 7 Auswertung
+
+- **FF1 (T):** deskriptiv — Anteil der Sessions, deren Doku je System vor Veranstaltungsende fertig war; Latenzverteilungen (Box-Plots); Fehlerraten. Eine Kernabbildung: **Qualität vs. Latenz/Kosten/Energie** als Pareto-Streudiagramm.
+- **FF2 (I):** drei Systeme pro Dimension. Da dieselben Sessions in allen Bedingungen → **gepaarte Verfahren** (Friedman bzw. lineare gemischte Modelle, Session als Random Effect). Auto-Eval (CREAM/MESA-artig) als Vollerhebung, an der menschlichen Stichprobe validiert (ICC/gewichtetes Kappa). **Effektstärken statt nur p-Werte** (kleines N).
+- **FF3 (D):** mehrdimensionale Trade-off-Matrix Cloud vs. lokal (Qualität, Geschwindigkeit, Kosten, Energie, Datenschutz, Reproduzierbarkeit, Resilienz).
+- **FF4 (E):** UTAUT2-Konstrukt-Scores (Mittelwerte, Cronbachs α); Pre→Post-Vergleich (aggregiert, bei Code paarweise) für Erwartung/Vertrauen; blind→entblindet für die Cloud-vs-lokal-Präferenz.
+- **FF5 (Hybridität):** Präsenz vs. Online als Strata (Mann-Whitney/gemischte Modelle); Sessionkontext (Audio, Online-Anteil, Buddy) als Prädiktoren der Doku-Qualität.
+- **FF6 (Partizipation):** Likert deskriptiv + thematische Analyse der Freitexte/Interviews.
+- **Integration (Mixed Methods):** Joint-Display-Tabellen — wo technische Metrik und subjektive Bewertung *auseinanderfallen*, ist der Einstieg für die qualitative Vertiefung.
+
+**Statistik-Realismus:** Mit einem Event ist N (TN/Sessions) begrenzt. Als **Pilot-/Feasibility-Studie mit explorativem Vergleich** rahmen; Effektstärken + Konfidenzintervalle + qualitative Triangulation sind glaubwürdiger als überdehnte Signifikanztests oder ein voll spezifiziertes PLS-SEM.
+
+### 8 Limitationen
+
+- **Single-Case, KI-affine Community** (Motto „AI for Work that Works!") → Akzeptanz nach oben verzerrt; keine Generalisierung.
+- **Modell × Hardware konfundiert** → Vergleich von *Deployment-Systemen*, nicht isolierten Modellen (bewusst so gerahmt).
+- **Identische Prompts** maximieren interne Validität, spiegeln aber nicht die je System optimale Konfiguration.
+- **ASR als Vorstufe** propagiert Transkriptionsfehler in alle Zusammenfassungen (für die Gold-Standard-Teilstichprobe kontrollieren; WER berichten).
+- **Sprache Deutsch** → lokale Modelle oft schwächer in nicht-englischen Sprachen; berichtenswerte Bedingung.
+- **Live-Polls = überwiegend Querschnitt** (paarweise nur mit anonymem Code); kein Ethikvotum mehr möglich (informierte Einwilligung trägt dennoch).
+- **Judge-Bias** bei LLM-as-a-Judge → Drittmodell/mehrere Judges, an Menschen verankert.
