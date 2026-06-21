@@ -33,3 +33,43 @@ Informiert durch **Media Richness** (Daft/Lengel) und **Social Presence** (Short
 
 > **Kurzform für den Artikel:** STS als Dach → TIDE (Qualität) + UTAUT2/Trust (Akzeptanz) + Partizipationskultur (CSCW-Beitrag), mit Präsenz/Online als durchgängiger Stratum.
 
+### 2 Forschungsfragen (zusammengeführt, an TIDE + Partizipation ausgerichtet)
+
+**FF1 — Machbarkeit/Zeitnähe (T).** Gelingt es, die Dokumentation aller drei Systeme bis zum Veranstaltungsende bereitzustellen? Wie verteilen sich Latenz, Durchsatz und Fehlerklassen je System?
+
+**FF2 — Qualität & Vergleich (I).** Wie unterscheiden sich Cloud-Referenz und die beiden lokalen Konfigurationen in Faktentreue, Vollständigkeit, Struktur, Prägnanz und Relevanz — gemessen durch menschliche Bewertung *und* referenzfreie Auto-Eval?
+
+**FF3 — Deployment-Trade-offs (D).** Welche Abwägungen (Qualität ↔ Latenz ↔ Kosten ↔ Energie ↔ Datenschutz ↔ Ausfallsicherheit) ergeben sich zwischen Cloud und lokal?
+
+**FF4 — Akzeptanz & Präferenz (E).** Wie bewerten Teilnehmende, Session-Owner und Orga Nützlichkeit, Vertrauen und Nutzungsabsicht? Verschiebt sich die Präferenz, wenn Datenschutz/Lokalität transparent gemacht werden? (blind → entblindet)
+
+**FF5 — Hybridität.** Unterscheiden sich Wahrnehmung und Nutzen der KI-Doku zwischen Präsenz- und Online-TN? Welche technisch-sozialen Sessionbedingungen (Audio, Online-Anteil, Hybrid-Buddy anwesend) beeinflussen die Doku-Qualität?
+
+**FF6 — Partizipationskultur.** Verändert die KI-Dokumentation, wie Teilnehmende die Unkonferenz und ihre eigene Beteiligung an der Dokumentation erleben?
+
+> Für eine erste Publikation Schwerpunkt wählen: **Systems/IS-Paper** (FF1–FF3 + TIDE-Framework, Venues ECIS/WI/i-KNOW/HICSS) oder **CSCW-Paper** (FF4–FF6 + Partizipation, Venues CSCW/MuC/C&T). Ein Datensatz, zwei mögliche Artikel.
+
+### 3 Was bereits steht — und entlastet
+
+Eure Vorarbeit nimmt die größten Blocker weg:
+- **Einwilligung zur Datenerfassung + KI-Auswertung** liegt vor → operativ entscheidend (kein Erhebungsstopp).
+- **DSGVO-Voraussetzungen** geschaffen → der heikelste Punkt (Cloud-Übertragung außerhalb EU) ist abgedeckt; der **lokale Pfad** bleibt als datensouveräne Alternative ein *inhaltliches Argument* der Studie, nicht nur Compliance.
+- **Creative-Commons-Lizenzierung** (CC BY) → Open-Science-Bereitstellung von Instrumenten, Daten und Prompts ist ohne Zusatzklärung möglich und erhöht Zitierbarkeit/Glaubwürdigkeit.
+- **Erprobtes Evaluationsmodell aus loscon22** (Feedback-/Hybrid-Experience-Formular, Abschlussrunde, Orga-Retro) → wiederverwendbar und vergleichbar.
+
+**Offen und nicht nachholbar:** ein **Ethikvotum** (falls eine Hochschule beteiligt ist) lässt sich in 2 Tagen nicht mehr einholen — im Artikel offen als Limitation benennen; die vorhandene informierte Einwilligung trägt die Erhebung dennoch.
+
+### 4 Der entscheidende Hebel: Live-Erhebung bei Einlass/Eröffnung
+
+Du hast genannt, dass ihr **mündlich am Anfang** (vor Ort und online) informieren und sogar **abfragen** könnt. Das ist der Schlüssel, um trotz fehlender Vorlaufzeit eine **Pre-Messung** zu retten — sie muss nur ultrakurz und live-tauglich sein.
+
+**Pre-Messung als Live-Mikro-Umfrage im Eröffnungsplenum** (≈ 2 Minuten):
+- **Vor Ort:** Handzeichen/„Steht-auf-wenn"-Abfrage *oder* — besser auswertbar — ein QR-Code auf der Eröffnungsfolie zu einem 4–5-Item-Live-Poll (Mentimeter/ein Etherpad-Formular/Discord-Poll).
+- **Online:** derselbe Link im Teams-/Discord-Chat, zeitgleich.
+- Inhalt: Teilnahmeform, KI-Vorerfahrung, Cloud-vs-lokal-Grundhaltung, Datenschutzbedenken, Erwartung an die KI-Doku (Items siehe B.6.1).
+
+**Symmetrisch dazu: Post-Messung im Schlussplenum** mit eigenem **5-Minuten-Slot** (genau wie loscon22 mit fester Abschlussrunde). Das ist der wirksamste Hebel für eine brauchbare Rücklaufquote im hybriden Live-Setting.
+
+**Pre/Post anonym verknüpfen (optional, aber wertvoll):**
+Live-Polls liefern normalerweise nur **aggregierte Querschnitte** (Pre ≠ dieselbe Person wie Post) — eine *gruppenbezogene* Veränderungsmessung. Wollt ihr **personenbezogene Paardaten** (echte Veränderung pro Person) ohne Klarnamen, nutzt einen **selbstgenerierten anonymen Code**: z. B. „2. Buchstabe des Vornamens der Mutter + Tag des eigenen Geburtstags (TT) + 1. Buchstabe des Geburtsorts". Dieselbe Anweisung im Pre- und Post-Poll erzeugt denselben Code → Paarung möglich, DSGVO-konform, ohne Identifikation. Trennt echte Within-Person-Verschiebung (z. B. Vertrauen) von Stichprobenartefakten.
+
