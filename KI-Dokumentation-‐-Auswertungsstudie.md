@@ -1,4 +1,3 @@
-## Konzept für KI-Dokumentation
 ### 0 Leitidee
 
 Eine **explorative, sozio-technische Pilot-/Machbarkeits-Feldstudie**, die an einem realen hybriden Großevent drei **Deployment-Systeme** (Cloud-Referenz vs. zwei lokale Konfigurationen) zur **Echtzeit-Dokumentation** vergleicht — bewertet entlang des **TIDE-Frameworks** (Zeitnähe, Inhaltsqualität, Deployment-Effizienz, Experience) und ergänzt um die für Unkonferenzen spezifische Frage, **was KI-Dokumentation mit der partizipativen Selbstdokumentations-Kultur macht.**
