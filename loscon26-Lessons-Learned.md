@@ -7,7 +7,9 @@ Hier kann das Orga-Team schon während der Orga-Phase Erfahrungen und Einsichten
 - Nicole: Makeathon Kata war für Online nur bedingt geeignet, viel Verwirrung, keine Erklärung wie Wokwi funktioniert etc. 
 - Nicole: haben Makeathon durch Moderation/Teilen aufgefangen bekommen, aber Zeit viel zu lange weil stretch goal auch nur für physische Elemente waren
 - Nicole: Szenen vor Ort spielen war für Online zu weit weg von der Kamera... besser wäre es auf der Bühne gewesen, um sich abzugrenzen (und die Folie war für Online mehr hinderlich als Deko)
-- Nicole: als Online Lightning Talkerin habe ich keinerlei Reaktion aus dem Publikum mitbekommen, man spricht in die Stille, was nur der halbe Spaß ist (ich weiß, bin selbst schuld - ist trotzdem so ;) )
+- Nicole: als Online Lightning Talkerin habe ich keinerlei Reaktion aus dem Publikum mitbekommen, man spricht in die Stille, was nur der halbe Spaß ist (ich weiß, bin selbst schuld - ist trotzdem so 😉 )
+- Nicole: Seatable für Einreichung ok, keine Filter mehr in der Liste, darüber nachdenken, wann wir die Stimmvergabe freigeben
+- Übertragung in Pretalx ist bei vielen Einreichungen echte Herausforderung für eine Tastatur und zwei Bildschirme... Optimierungsgedanken willkommen 😉
 
 
 
