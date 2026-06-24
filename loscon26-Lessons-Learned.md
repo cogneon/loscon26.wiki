@@ -18,6 +18,12 @@ Hier kann das Orga-Team schon während der Orga-Phase Erfahrungen und Einsichten
 – Doris: Barcamp Sessions: Finden wir es okay, dass jemand 2 Sessions bei so wenigen freien Slots gibt? (vorbestellt und neu gepitched) 
 - Doris: Barcamp Sessions: Finden wir es okay, dass bei wenigen freien Slots nur 2,5x (einmal Duo) Frauen als Sessiongebende an den Start kommen?
 - Nicole: für die Video-Doku auch ein Hochformat-Visual nutzen
+- Nicole: Optimierungspotential für Moderation/Ton bzgl. Online => früher den Saal-Ton wieder freischalten, denn oft sitzen die Onliner vor einer stummen Übertragung, während im Raum die Info schon geht, dass wir in 3 min starten  u.ä.... auch die Online Moderation kann das nicht abfangen, weil wir es auch nicht hören...
+- Nicole: neue Einblendung dass Online nicht gehört wird, viel besser!
+- Nicole: positiv: FOH Channel, weil man technische Probleme gefühlt besser adressieren konnte
+- Nicole: toll, dass Magnus vor Ort bei dem Online Makeathon mitgemacht hat - hybrid 🤩
+
+
 
 
 
