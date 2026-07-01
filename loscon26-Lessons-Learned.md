@@ -31,7 +31,7 @@ Hier kann das Orga-Team schon während der Orga-Phase Erfahrungen und Einsichten
 - Benedikt: Teller für Catering Abend wären gut (über Burg ordern)
 - Kaffee an Tag: Maschine war nicht freigeschaltet, Abends waren keine alkoholischen Getränke da/bestellt (Problematik mündliche Absprache vs. Tagungsplaner) -> nächster Jahr Tagungsplaner ernster nehmen und an Tag 0 alles nochmal mit Burg durchsprechen
 - Simon: Ergebnis AI Crowdsourcing nicht veröffentlicht. Grund: "nur" 27 eingereichte Use Cases und "nur" 15 Bewertungen. Das ist keine "Crowd"; Veröffentlichung müssen wir trotzdem noch machen, damit sich die Mühe für die Mitmacher:innen gelohnt hat. -> in lernOS KI Leitfaden dauerhaft integrieren und bei lernOS Meetup vorstellen?
-
+- Thomas: zu den Barcamp Sessions –> mobile Kamera für perfectly hybrid | Ich habe versucht das mit meinem Smartphone umzusetzen. Die Videos zeigen quasi die Onliner-Sicht und ich bin viel tiefer in der Session, wenn ich die sprechende Person sehen kann. Die Raumkamera selbst kann das so nicht abbilden.
 
 
 
