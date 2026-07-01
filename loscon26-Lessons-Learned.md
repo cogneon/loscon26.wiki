@@ -22,6 +22,15 @@ Hier kann das Orga-Team schon während der Orga-Phase Erfahrungen und Einsichten
 - Nicole: neue Einblendung dass Online nicht gehört wird, viel besser!
 - Nicole: positiv: FOH Channel, weil man technische Probleme gefühlt besser adressieren konnte
 - Nicole: toll, dass Magnus vor Ort bei dem Online Makeathon mitgemacht hat - hybrid 🤩
+- Silvia: Audio-Einwahl in Stage-Kanal Discord funktioniert nicht zuverlässig (bei den meisten klappt es nicht) -> Test in der Akademie
+- Simon: 5 Podcasts bei 4 Slots zugesagt (Jochen-Podcast lief außer der Reihe)
+- Silvia: SD-Karte war voll (noch von Datev Event) -> vorher prüfen
+- Siliva: Lautsprecher (wieder) an Podcast-Tisch anschließen
+- Simon: WLAN Access Points DJH Event auf maximal 150 Endgeräte beschränkt. Führte dazu, dass Breakoutraum-Rechner nicht mehr ins WLAN kamen -> Burg fragen, ob das erhöht werden kann; eigenes Backup Netz (wieder) mitnehmen)
+- Simon: FOH kurz vor Start nicht besetzt (kurz vor 9, eigentlich hätte Bühne um 08:45 live gehen sollen)
+- Benedikt: Teller für Catering Abend wären gut (über Burg ordern)
+- Kaffee an Tag: Maschine war nicht freigeschaltet, Abends waren keine alkoholischen Getränke da/bestellt (Problematik mündliche Absprache vs. 
+
 
 
 
