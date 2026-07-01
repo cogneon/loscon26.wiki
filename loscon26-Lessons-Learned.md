@@ -29,7 +29,8 @@ Hier kann das Orga-Team schon während der Orga-Phase Erfahrungen und Einsichten
 - Simon: WLAN Access Points DJH Event auf maximal 150 Endgeräte beschränkt. Führte dazu, dass Breakoutraum-Rechner nicht mehr ins WLAN kamen -> Burg fragen, ob das erhöht werden kann; eigenes Backup Netz (wieder) mitnehmen)
 - Simon: FOH kurz vor Start nicht besetzt (kurz vor 9, eigentlich hätte Bühne um 08:45 live gehen sollen)
 - Benedikt: Teller für Catering Abend wären gut (über Burg ordern)
-- Kaffee an Tag: Maschine war nicht freigeschaltet, Abends waren keine alkoholischen Getränke da/bestellt (Problematik mündliche Absprache vs. 
+- Kaffee an Tag: Maschine war nicht freigeschaltet, Abends waren keine alkoholischen Getränke da/bestellt (Problematik mündliche Absprache vs. Tagungsplaner) -> nächster Jahr Tagungsplaner ernster nehmen und an Tag 0 alles nochmal mit Burg durchsprechen
+- Simon: Ergebnis AI Crowdsourcing nicht veröffentlicht. Grund: "nur" 27 eingereichte Use Cases und "nur" 15 Bewertungen. Das ist keine "Crowd"; Veröffentlichung müssen wir trotzdem noch machen, damit sich die Mühe für die Mitmacher:innen gelohnt hat. -> in lernOS KI Leitfaden dauerhaft integrieren und bei lernOS Meetup vorstellen?
 
 
 
