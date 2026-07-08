@@ -40,12 +40,5 @@ Hier kann das Orga-Team schon während der Orga-Phase Erfahrungen und Einsichten
 - Thomas: zu den Barcamp Sessions –> mobile Kamera für perfectly hybrid | Ich habe versucht das mit meinem Smartphone umzusetzen. Die Videos zeigen quasi die Onliner-Sicht und ich bin viel tiefer in der Session, wenn ich die sprechende Person sehen kann. Die Raumkamera selbst kann das so nicht abbilden. (Nicole: gerne mit Gimbel, weil sonst das Online Erlebnis nicht ganz so gut ist)
 - Felix: bei zwei meiner vier Barcampsessions war der Sprecheranteil rund 75% der Air Time. Finde ich für einen Barcamp unpassend, auch wenn die Sessions unterhaltsam waren. Sessionowner-Briefing anpassen. +1 (Nicole: oder inneren Karlheinz aktivieren und Regeln/Commitment für Barcamps wieder an die Oberfläche holen)
 - Felix: Kurze Übersicht über den Stand und die Nutzung der lernOS-Plattform & -Community und Einladung mitzuwirken sollte als Programmpunkt eingebaut werden. Vielleicht als Einstieg in Tag 2? +1 (Nicole: fand auch, dass das Thema KI den Community Charakter stark überdeckt hat)
-
-
-
-
-
-
-
-
+- Simon: Umfrage zu KI-basierter Dokumentation war etwas "mit heißer Nadel gestrickt" und zu "AI sloppy"; beim nächsten Mal auf eine, maximal zwei Umfragen setzen.
 - ...
