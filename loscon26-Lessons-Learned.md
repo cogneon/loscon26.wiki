@@ -1,14 +1,14 @@
 Hier kann das Orga-Team schon während der Orga-Phase Erfahrungen und Einsichten aufschreiben, damit wir die in der Retro nicht vergessen.
 
 - Simon: Idee, Blog in Infoseiten integrieren, statt Teil auf lernos.org, Teil auf cogneon.de (?welcher Blog?)
-- Simon: Satelliten sind die Zukunft für das Wachstum der loscon (der Community), noch haben wir aber mMn noch nicht den richtigen Ansatz gefunden +2 Sabrina: Warum sind „nur“ die Satelliten die Zukunft und nicht online?
+- Simon: Satelliten sind die Zukunft für das Wachstum der loscon (der Community), noch haben wir aber mMn noch nicht den richtigen Ansatz gefunden +2 Sabrina: Warum sind „nur“ die Satelliten die Zukunft und nicht online? Ellen: gemeinsam Lernen, Motto der loscon und online - das scheint ein heftiger Ansatz zu sein gepaart mit geringer Bindung an die Community. Die Bindung muss mMn schon sehr viel früher erfolgen mit echten Aktivitäten seitens der Satelliten, so dass sie heiß drauf sind beim eigentlichen Event dabei zu sein.  
 - Felix: Satellitenaufbau in die neue lernOS Meetups Serie einbauen. Zum Beispiel in jedem Meetup einen potenzieller Standort einladen und in die Agenda einbauen.
 -  Sabrina: Erfolgreiche Satelliten dieses und letztes Jahr waren gastgebende Firmen. Gezielte Ansprache wegen verschiedener Bedürfnisse im Vergleich sinnvoll
 - Simon: Tool zum Export von Discord-Kanälen hat kurz vor loscon nicht mehr funktioniert, deswegen kein "Tinder-Matching"
 - Nicole: Große Gruppe wieder zusammenrufen - vielleicht mit einer Rezeptionsklingel o.ä. anstatt Mama-Drohung? Ja, irgendein Signal, das zum Film-Motto passt +2
 - Nicole: Makeathon Kata war für Online nur bedingt geeignet, viel Verwirrung, keine Erklärung wie Wokwi funktioniert etc. +2  Sabrina: Ergebnisse online wurden aus Nürnberg auch nicht erfragt
 - Nicole: haben Makeathon durch Moderation/Teilen aufgefangen bekommen, aber Zeit viel zu lange weil stretch goal auch nur für physische Elemente waren +2
-- Felix: Bei Makeathons die Teilgebenden einladen, schon zu Hause die downloadintensiven Schritte vorzunehmen (z.B. ArduinoIDE). Das hat viele Teams gebremst und manche auch frustriert.
+- Felix: Bei Makeathons die Teilgebenden einladen, schon zu Hause die downloadintensiven Schritte vorzunehmen (z.B. ArduinoIDE). Das hat viele Teams gebremst und manche auch frustriert. +1
 - Nicole: Szenen vor Ort spielen war für Online zu weit weg von der Kamera... besser wäre es auf der Bühne gewesen, um sich abzugrenzen (und die Folie war für Online mehr hinderlich als Deko) +2 (trotzdem geniale Aktion der Mods / ds) 
 - Felix: das Film-Motto als roten Faden durch die beiden Tage in unterschiedlichen Formaten (Moderation, Szenen, Visuals,...) hat gewirkt - Sabrina: Weniger wäre für mich mehr gewesen.
 - Nicole: als Online Lightning Talkerin habe ich keinerlei Reaktion aus dem Publikum mitbekommen, man spricht in die Stille, was nur der halbe Spaß ist (ich weiß, bin selbst schuld - ist trotzdem so 😉 ) +2
@@ -34,11 +34,13 @@ Hier kann das Orga-Team schon während der Orga-Phase Erfahrungen und Einsichten
 - Silvia: Lautsprecher (wieder) an Podcast-Tisch anschließen
 - Simon: WLAN Access Points DJH Event auf maximal 150 Endgeräte beschränkt. Führte dazu, dass Breakoutraum-Rechner nicht mehr ins WLAN kamen -> Burg fragen, ob das erhöht werden kann; eigenes Backup Netz (wieder) mitnehmen)
 - Simon: FOH kurz vor Start nicht besetzt (kurz vor 9, eigentlich hätte Bühne um 08:45 live gehen sollen)
-- Benedikt: Teller für Catering Abend wären gut (über Burg ordern)
+- Benedikt: Teller für Catering Abend wären gut (über Burg ordern) +1
 - Kaffee an Tag: Maschine war nicht freigeschaltet, Abends waren keine alkoholischen Getränke da/bestellt (Problematik mündliche Absprache vs. Tagungsplaner) -> nächster Jahr Tagungsplaner ernster nehmen und an Tag 0 alles nochmal mit Burg durchsprechen
-- Simon: Ergebnis AI Crowdsourcing nicht veröffentlicht. Grund: "nur" 27 eingereichte Use Cases und "nur" 15 Bewertungen. Das ist keine "Crowd"; Veröffentlichung müssen wir trotzdem noch machen, damit sich die Mühe für die Mitmacher:innen gelohnt hat. -> in lernOS KI Leitfaden dauerhaft integrieren und bei lernOS Meetup vorstellen? +2
+- Simon: Ergebnis AI Crowdsourcing nicht veröffentlicht. Grund: "nur" 27 eingereichte Use Cases und "nur" 15 Bewertungen. Das ist keine "Crowd"; Veröffentlichung müssen wir trotzdem noch machen, damit sich die Mühe für die Mitmacher:innen gelohnt hat. -> in lernOS KI Leitfaden dauerhaft integrieren und bei lernOS Meetup vorstellen? +3
 - Thomas: zu den Barcamp Sessions –> mobile Kamera für perfectly hybrid | Ich habe versucht das mit meinem Smartphone umzusetzen. Die Videos zeigen quasi die Onliner-Sicht und ich bin viel tiefer in der Session, wenn ich die sprechende Person sehen kann. Die Raumkamera selbst kann das so nicht abbilden. (Nicole: gerne mit Gimbel, weil sonst das Online Erlebnis nicht ganz so gut ist)
-- Felix: bei zwei meiner vier Barcampsessions war der Sprecheranteil rund 75% der Air Time. Finde ich für einen Barcamp unpassend, auch wenn die Sessions unterhaltsam waren. Sessionowner-Briefing anpassen. +1 (Nicole: oder inneren Karlheinz aktivieren und Regeln/Commitment für Barcamps wieder an die Oberfläche holen)
+- Felix: bei zwei meiner vier Barcampsessions war der Sprecheranteil rund 75% der Air Time. Finde ich für einen Barcamp unpassend, auch wenn die Sessions unterhaltsam waren. Sessionowner-Briefing anpassen. +2 (Nicole: oder inneren Karlheinz aktivieren und Regeln/Commitment für Barcamps wieder an die Oberfläche holen) Ellen: Regeln fürs Barcamp sichtbar aufhängen in den Räumen (wir haben doch eine Sketchnote dazu - Hinweis durch Room-Buddy)
 - Felix: Kurze Übersicht über den Stand und die Nutzung der lernOS-Plattform & -Community und Einladung mitzuwirken sollte als Programmpunkt eingebaut werden. Vielleicht als Einstieg in Tag 2? +1 (Nicole: fand auch, dass das Thema KI den Community Charakter stark überdeckt hat)
 - Simon: Umfrage zu KI-basierter Dokumentation war etwas "mit heißer Nadel gestrickt" und zu "AI sloppy"; beim nächsten Mal auf eine, maximal zwei Umfragen setzen.
-- Hans: KI-Einsatz- ich gehe davon aus, dass wir bei der Loscon27 eine sehr veränderte Ausgangssituation für KI-Einsatz während der Loscon haben werden - Dokumentation (Was soll hinein, zu welchem Zeitpunkt veröffentlicht, wer macht das und wann, wo human in the loop erforderlich), KI-Einsatz als Teilnehmender (Platz in der Session,Ko-Moderator...), Chatbot Einsatz (oder wer weiß was es da nächstes Jahr sonst noch gibt...) usw.
+- Ellen: Aktivierung ist nicht als Video verfügbar, oder? Onliner hatte ich in diesem Moment ausgeblended und war fokussiert auf die Vibes vor Ort. 
+- Ellen: Wie können die Bilder von Rainer verwendet werden?
+- 
